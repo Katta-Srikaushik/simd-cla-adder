@@ -1,0 +1,1852 @@
+* NGSPICE file created from base8core.ext - technology: scmos
+
+M1000 gnd Hcla/cy1/o/i1 Hcla/cy1/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1001 Hcla/cy1/o/y Hcla/cy1/o/i1 Hcla/cy1/o/a_13_49# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1002 Hcla/cy1/o/y Hcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1003 Hcla/cy1/o/a_13_49# Hcla/pg0/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1004 Hcla/cy1/o/i1 Hcla/cy1/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1005 Hcla/cy1/o/i1 Hcla/cy1/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.162p ps=1.62u
+M1006 Hcla/sm1/c Hcla/cy1/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.648p pd=4.68u as=48.5352p ps=0.333m
+M1007 Hcla/sm1/c Hcla/cy1/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.324p pd=3.24u as=20.5092p ps=0.19044m
+M1008 Hcla/cy1/a1nd/a_21_21# Hcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1009 vdd Hcla/sm0/p Hcla/cy1/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1010 Hcla/cy1/a1nd/y Lc4 Hcla/cy1/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1011 Hcla/cy1/a1nd/y Lc4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1012 Hcla/cy2/o/i2 Hcla/cy2/a2nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1013 Hcla/cy2/o/i2 Hcla/cy2/a2nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1014 Hcla/cy2/o/a_21_59# Hcla/cy2/o/i1 Hcla/cy2/o/a_13_59# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1015 gnd Hcla/cy2/o/i1 Hcla/cy2/o/y Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1016 Hcla/cy2/o/y Hcla/cy2/o/i2 Hcla/cy2/o/a_21_59# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1017 Hcla/cy2/o/a_13_59# Hcla/pg1/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1018 Hcla/cy2/o/y Hcla/cy2/o/i2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1019 Hcla/cy2/o/y Hcla/pg1/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1020 Hcla/cy2/a2nd/y Lc4 Hcla/cy2/a2nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1021 vdd Hcla/sm1/p Hcla/cy2/a2nd/y vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1022 Hcla/cy2/a2nd/y Hcla/sm0/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1023 Hcla/cy2/a2nd/y Lc4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1024 Hcla/cy2/a2nd/a_29_21# Hcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1025 Hcla/cy2/a2nd/a_37_21# Hcla/sm1/p Hcla/cy2/a2nd/a_29_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1026 Hcla/cy2/o/i1 Hcla/cy2/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1027 Hcla/cy2/o/i1 Hcla/cy2/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1028 Hcla/sm2/c Hcla/cy2/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.648p pd=4.68u as=0 ps=0
+M1029 Hcla/sm2/c Hcla/cy2/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.324p pd=3.24u as=0 ps=0
+M1030 Hcla/cy2/a1nd/a_21_21# Hcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1031 vdd Hcla/pg0/g Hcla/cy2/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1032 Hcla/cy2/a1nd/y Hcla/sm1/p Hcla/cy2/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1033 Hcla/cy2/a1nd/y Hcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1034 Hcla/cy4/o/i4 Hcla/cy4/a4nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1035 Hcla/cy4/o/i4 Hcla/cy4/a4nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1036 Hcla/cy4/o/y Hcla/cy4/o/i4 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1037 Hcla/cy4/o/a_21_59# Hcla/cy4/o/i1 Hcla/cy4/o/a_13_59# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1038 gnd Hcla/cy4/o/i1 Hcla/cy4/o/y Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1039 Hcla/cy4/o/a_29_59# Hcla/cy4/o/i2 Hcla/cy4/o/a_21_59# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1040 Hcla/cy4/o/a_13_59# Hcla/pg3/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1041 Hcla/cy4/o/y Hcla/cy4/o/i2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1042 Hcla/cy4/o/y Hcla/pg3/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1043 Hcla/cy4/o/a_37_59# Hcla/cy4/o/i3 Hcla/cy4/o/a_29_59# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1044 gnd Hcla/cy4/o/i3 Hcla/cy4/o/y Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1045 Hcla/cy4/o/y Hcla/cy4/o/i4 Hcla/cy4/o/a_37_59# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1046 Hcla/cy4/o/i2 Hcla/cy4/a2nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1047 Hcla/cy4/o/i2 Hcla/cy4/a2nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1048 vdd Hcla/sm1/p Hcla/cy4/a4nd/y vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1049 Hcla/cy4/a4nd/a_61_21# Hcla/sm2/p Hcla/cy4/a4nd/a_53_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1050 Hcla/cy4/a4nd/a_45_21# Hcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1051 Hcla/cy4/a4nd/y Hcla/sm0/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1052 Hcla/cy4/a4nd/a_69_21# Hcla/sm3/p Hcla/cy4/a4nd/a_61_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1053 Hcla/cy4/a4nd/a_53_21# Hcla/sm1/p Hcla/cy4/a4nd/a_45_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1054 vdd Hcla/sm3/p Hcla/cy4/a4nd/y vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1055 Hcla/cy4/a4nd/y Lc4 Hcla/cy4/a4nd/a_69_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1056 Hcla/cy4/a4nd/y Hcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1057 Hcla/cy4/a4nd/y Lc4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1058 Hcla/cy4/a2nd/y Hcla/sm3/p Hcla/cy4/a2nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1059 vdd Hcla/sm2/p Hcla/cy4/a2nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.7128p ps=4.86u
+M1060 Hcla/cy4/a2nd/y Hcla/pg1/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1061 Hcla/cy4/a2nd/y Hcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1062 Hcla/cy4/a2nd/a_29_21# Hcla/pg1/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1063 Hcla/cy4/a2nd/a_37_21# Hcla/sm2/p Hcla/cy4/a2nd/a_29_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1064 Hcla/cy4/o/i3 Hcla/cy4/a3nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1065 Hcla/cy4/o/i3 Hcla/cy4/a3nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1066 Hcla/cy4/o/i1 Hcla/cy4/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1067 Hcla/cy4/o/i1 Hcla/cy4/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1068 Hc4 Hcla/cy4/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1069 Hc4 Hcla/cy4/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1070 Hcla/cy4/a3nd/y Hcla/sm3/p Hcla/cy4/a3nd/a_53_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1071 Hcla/cy4/a3nd/a_45_21# Hcla/sm1/p Hcla/cy4/a3nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1072 Hcla/cy4/a3nd/y Hcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1073 Hcla/cy4/a3nd/y Hcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1074 Hcla/cy4/a3nd/a_53_21# Hcla/sm2/p Hcla/cy4/a3nd/a_45_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1075 vdd Hcla/pg0/g Hcla/cy4/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1076 Hcla/cy4/a3nd/a_37_21# Hcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1077 vdd Hcla/sm2/p Hcla/cy4/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1078 Hcla/cy4/a1nd/a_21_21# Hcla/pg2/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1079 vdd Hcla/pg2/g Hcla/cy4/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1080 Hcla/cy4/a1nd/y Hcla/sm3/p Hcla/cy4/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1081 Hcla/cy4/a1nd/y Hcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1082 Hcla/cy3/o/i2 Hcla/cy3/a2nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1083 Hcla/cy3/o/i2 Hcla/cy3/a2nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1084 Hcla/cy3/o/a_29_69# Hcla/cy3/o/i2 Hcla/cy3/o/a_21_69# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1085 Hcla/cy3/o/a_13_69# Hcla/pg2/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1086 gnd Hcla/cy3/o/i1 Hcla/cy3/o/y Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1087 Hcla/cy3/o/y Hcla/cy3/o/i3 Hcla/cy3/o/a_29_69# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1088 Hcla/cy3/o/y Hcla/cy3/o/i2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1089 Hcla/cy3/o/y Hcla/pg2/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1090 gnd Hcla/cy3/o/i3 Hcla/cy3/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1091 Hcla/cy3/o/a_21_69# Hcla/cy3/o/i1 Hcla/cy3/o/a_13_69# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1092 Hcla/cy3/a2nd/y Hcla/sm2/p Hcla/cy3/a2nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1093 vdd Hcla/sm1/p Hcla/cy3/a2nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.7128p ps=4.86u
+M1094 Hcla/cy3/a2nd/y Hcla/pg0/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1095 Hcla/cy3/a2nd/y Hcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1096 Hcla/cy3/a2nd/a_29_21# Hcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1097 Hcla/cy3/a2nd/a_37_21# Hcla/sm1/p Hcla/cy3/a2nd/a_29_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1098 Hcla/cy3/o/i3 Hcla/cy3/a3nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1099 Hcla/cy3/o/i3 Hcla/cy3/a3nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1100 Hcla/cy3/o/i1 Hcla/cy3/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1101 Hcla/cy3/o/i1 Hcla/cy3/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1102 Hcla/sm3/c Hcla/cy3/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.648p pd=4.68u as=0 ps=0
+M1103 Hcla/sm3/c Hcla/cy3/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.324p pd=3.24u as=0 ps=0
+M1104 Hcla/cy3/a3nd/y Lc4 Hcla/cy3/a3nd/a_53_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1105 Hcla/cy3/a3nd/a_45_21# Hcla/sm1/p Hcla/cy3/a3nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0.1944p ps=1.8u
+M1106 Hcla/cy3/a3nd/y Hcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.7776p pd=5.04u as=0 ps=0
+M1107 Hcla/cy3/a3nd/y Lc4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1108 Hcla/cy3/a3nd/a_53_21# Hcla/sm2/p Hcla/cy3/a3nd/a_45_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1109 vdd Hcla/sm0/p Hcla/cy3/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1110 Hcla/cy3/a3nd/a_37_21# Hcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1111 vdd Hcla/sm2/p Hcla/cy3/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1112 Hcla/cy3/a1nd/a_21_21# Hcla/pg1/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1113 vdd Hcla/pg1/g Hcla/cy3/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1114 Hcla/cy3/a1nd/y Hcla/sm2/p Hcla/cy3/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1115 Hcla/cy3/a1nd/y Hcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1116 b4 Hcla/pg0/xx/a_13_41# Hcla/sm0/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1117 Hcla/pg0/xx/a_13_41# a4 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1118 a4 b4 Hcla/sm0/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1119 Hcla/sm0/p b4 Hcla/pg0/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1120 Hcla/sm0/p a4 b4 vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1121 Hcla/pg0/xx/a_13_41# a4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1122 Hcla/pg0/g Hcla/pg0/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1123 Hcla/pg0/g Hcla/pg0/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1124 Hcla/pg0/gnd/a_21_21# b4 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1125 vdd b4 Hcla/pg0/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1126 Hcla/pg0/gnd/y a4 Hcla/pg0/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1127 Hcla/pg0/gnd/y a4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1128 b5 Hcla/pg1/xx/a_13_41# Hcla/sm1/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1129 Hcla/pg1/xx/a_13_41# a5 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1130 a5 b5 Hcla/sm1/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.7128p ps=4.86u
+M1131 Hcla/sm1/p b5 Hcla/pg1/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1132 Hcla/sm1/p a5 b5 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1133 Hcla/pg1/xx/a_13_41# a5 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1134 Hcla/pg1/g Hcla/pg1/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1135 Hcla/pg1/g Hcla/pg1/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1136 Hcla/pg1/gnd/a_21_21# b5 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1137 vdd b5 Hcla/pg1/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1138 Hcla/pg1/gnd/y a5 Hcla/pg1/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1139 Hcla/pg1/gnd/y a5 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1140 b6 Hcla/pg2/xx/a_13_41# Hcla/sm2/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1141 Hcla/pg2/xx/a_13_41# a6 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1142 a6 b6 Hcla/sm2/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.7128p ps=4.86u
+M1143 Hcla/sm2/p b6 Hcla/pg2/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1144 Hcla/sm2/p a6 b6 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1145 Hcla/pg2/xx/a_13_41# a6 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1146 Hcla/pg2/g Hcla/pg2/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1147 Hcla/pg2/g Hcla/pg2/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1148 Hcla/pg2/gnd/a_21_21# b6 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1149 vdd b6 Hcla/pg2/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1150 Hcla/pg2/gnd/y a6 Hcla/pg2/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1151 Hcla/pg2/gnd/y a6 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1152 b7 Hcla/pg3/xx/a_13_41# Hcla/sm3/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1153 Hcla/pg3/xx/a_13_41# a7 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1154 a7 b7 Hcla/sm3/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.7128p ps=4.86u
+M1155 Hcla/sm3/p b7 Hcla/pg3/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1156 Hcla/sm3/p a7 b7 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1157 Hcla/pg3/xx/a_13_41# a7 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1158 Hcla/pg3/g Hcla/pg3/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1159 Hcla/pg3/g Hcla/pg3/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1160 Hcla/pg3/gnd/a_21_21# b7 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1161 vdd b7 Hcla/pg3/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1162 Hcla/pg3/gnd/y a7 Hcla/pg3/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1163 Hcla/pg3/gnd/y a7 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1164 Lc4 Hcla/sm0/xx/a_13_41# s4 Gnd nfet w=0.36u l=0.18u
++  ad=0.324p pd=3.24u as=0.1944p ps=1.8u
+M1165 Hcla/sm0/xx/a_13_41# Hcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1166 Hcla/sm0/p Lc4 s4 vdd pfet w=0.72u l=0.18u
++  ad=0.7128p pd=4.86u as=0.3888p ps=2.52u
+M1167 s4 Lc4 Hcla/sm0/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1168 s4 Hcla/sm0/p Lc4 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.648p ps=4.68u
+M1169 Hcla/sm0/xx/a_13_41# Hcla/sm0/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1170 Hcla/sm1/c Hcla/sm1/xx/a_13_41# s5 Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.1944p ps=1.8u
+M1171 Hcla/sm1/xx/a_13_41# Hcla/sm1/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1172 Hcla/sm1/p Hcla/sm1/c s5 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1173 s5 Hcla/sm1/c Hcla/sm1/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1174 s5 Hcla/sm1/p Hcla/sm1/c vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1175 Hcla/sm1/xx/a_13_41# Hcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1176 Hcla/sm2/c Hcla/sm2/xx/a_13_41# s6 Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.1944p ps=1.8u
+M1177 Hcla/sm2/xx/a_13_41# Hcla/sm2/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1178 Hcla/sm2/p Hcla/sm2/c s6 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1179 s6 Hcla/sm2/c Hcla/sm2/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1180 s6 Hcla/sm2/p Hcla/sm2/c vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1181 Hcla/sm2/xx/a_13_41# Hcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1182 Hcla/ld0/y s4 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1183 Hcla/ld0/y s4 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1184 Hcla/sm3/c Hcla/sm3/xx/a_13_41# s7 Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.1944p ps=1.8u
+M1185 Hcla/sm3/xx/a_13_41# Hcla/sm3/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1186 Hcla/sm3/p Hcla/sm3/c s7 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1187 s7 Hcla/sm3/c Hcla/sm3/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1188 s7 Hcla/sm3/p Hcla/sm3/c vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1189 Hcla/sm3/xx/a_13_41# Hcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1190 Hcla/ld1/y s5 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1191 Hcla/ld1/y s5 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1192 Hcla/ld3/y s7 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1193 Hcla/ld3/y s7 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1194 Hcla/ld2/y s6 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1195 Hcla/ld2/y s6 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1196 Hcla/ldc4/y Hc4 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1197 Hcla/ldc4/y Hc4 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1198 gnd Lcla/cy1/o/i1 Lcla/cy1/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.1944p ps=1.8u
+M1199 Lcla/cy1/o/y Lcla/cy1/o/i1 Lcla/cy1/o/a_13_49# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1200 Lcla/cy1/o/y Lcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1201 Lcla/cy1/o/a_13_49# Lcla/pg0/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1202 Lcla/cy1/o/i1 Lcla/cy1/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1203 Lcla/cy1/o/i1 Lcla/cy1/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1204 Lcla/sm1/c Lcla/cy1/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.648p pd=4.68u as=0 ps=0
+M1205 Lcla/sm1/c Lcla/cy1/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.324p pd=3.24u as=0 ps=0
+M1206 Lcla/cy1/a1nd/a_21_21# Lcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1207 vdd Lcla/sm0/p Lcla/cy1/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1208 Lcla/cy1/a1nd/y c0 Lcla/cy1/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1209 Lcla/cy1/a1nd/y c0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1210 Lcla/cy2/o/i2 Lcla/cy2/a2nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1211 Lcla/cy2/o/i2 Lcla/cy2/a2nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1212 Lcla/cy2/o/a_21_59# Lcla/cy2/o/i1 Lcla/cy2/o/a_13_59# vdd pfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1213 gnd Lcla/cy2/o/i1 Lcla/cy2/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.3564p ps=3.42u
+M1214 Lcla/cy2/o/y Lcla/cy2/o/i2 Lcla/cy2/o/a_21_59# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1215 Lcla/cy2/o/a_13_59# Lcla/pg1/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1216 Lcla/cy2/o/y Lcla/cy2/o/i2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1217 Lcla/cy2/o/y Lcla/pg1/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1218 Lcla/cy2/a2nd/y c0 Lcla/cy2/a2nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1219 vdd Lcla/sm1/p Lcla/cy2/a2nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.7128p ps=4.86u
+M1220 Lcla/cy2/a2nd/y Lcla/sm0/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1221 Lcla/cy2/a2nd/y c0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1222 Lcla/cy2/a2nd/a_29_21# Lcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1223 Lcla/cy2/a2nd/a_37_21# Lcla/sm1/p Lcla/cy2/a2nd/a_29_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1224 Lcla/cy2/o/i1 Lcla/cy2/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1225 Lcla/cy2/o/i1 Lcla/cy2/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1226 Lcla/sm2/c Lcla/cy2/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.648p pd=4.68u as=0 ps=0
+M1227 Lcla/sm2/c Lcla/cy2/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.324p pd=3.24u as=0 ps=0
+M1228 Lcla/cy2/a1nd/a_21_21# Lcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1229 vdd Lcla/pg0/g Lcla/cy2/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1230 Lcla/cy2/a1nd/y Lcla/sm1/p Lcla/cy2/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1231 Lcla/cy2/a1nd/y Lcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1232 Lcla/cy4/o/i4 Lcla/cy4/a4nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1233 Lcla/cy4/o/i4 Lcla/cy4/a4nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1234 Lcla/cy4/o/y Lcla/cy4/o/i4 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.5508p pd=5.22u as=0 ps=0
+M1235 Lcla/cy4/o/a_21_59# Lcla/cy4/o/i1 Lcla/cy4/o/a_13_59# vdd pfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1236 gnd Lcla/cy4/o/i1 Lcla/cy4/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1237 Lcla/cy4/o/a_29_59# Lcla/cy4/o/i2 Lcla/cy4/o/a_21_59# vdd pfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0 ps=0
+M1238 Lcla/cy4/o/a_13_59# Lcla/pg3/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1239 Lcla/cy4/o/y Lcla/cy4/o/i2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1240 Lcla/cy4/o/y Lcla/pg3/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1241 Lcla/cy4/o/a_37_59# Lcla/cy4/o/i3 Lcla/cy4/o/a_29_59# vdd pfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0 ps=0
+M1242 gnd Lcla/cy4/o/i3 Lcla/cy4/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1243 Lcla/cy4/o/y Lcla/cy4/o/i4 Lcla/cy4/o/a_37_59# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1244 Lcla/cy4/o/i2 Lcla/cy4/a2nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1245 Lcla/cy4/o/i2 Lcla/cy4/a2nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1246 vdd Lcla/sm1/p Lcla/cy4/a4nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=1.1016p ps=7.38u
+M1247 Lcla/cy4/a4nd/a_61_21# Lcla/sm2/p Lcla/cy4/a4nd/a_53_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0.1944p ps=1.8u
+M1248 Lcla/cy4/a4nd/a_45_21# Lcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1249 Lcla/cy4/a4nd/y Lcla/sm0/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1250 Lcla/cy4/a4nd/a_69_21# Lcla/sm3/p Lcla/cy4/a4nd/a_61_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1251 Lcla/cy4/a4nd/a_53_21# Lcla/sm1/p Lcla/cy4/a4nd/a_45_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1252 vdd Lcla/sm3/p Lcla/cy4/a4nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1253 Lcla/cy4/a4nd/y c0 Lcla/cy4/a4nd/a_69_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1254 Lcla/cy4/a4nd/y Lcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1255 Lcla/cy4/a4nd/y c0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1256 Lcla/cy4/a2nd/y Lcla/sm3/p Lcla/cy4/a2nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1257 vdd Lcla/sm2/p Lcla/cy4/a2nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.7128p ps=4.86u
+M1258 Lcla/cy4/a2nd/y Lcla/pg1/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1259 Lcla/cy4/a2nd/y Lcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1260 Lcla/cy4/a2nd/a_29_21# Lcla/pg1/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1261 Lcla/cy4/a2nd/a_37_21# Lcla/sm2/p Lcla/cy4/a2nd/a_29_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1262 Lcla/cy4/o/i3 Lcla/cy4/a3nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1263 Lcla/cy4/o/i3 Lcla/cy4/a3nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1264 Lcla/cy4/o/i1 Lcla/cy4/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1265 Lcla/cy4/o/i1 Lcla/cy4/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1266 Lc4 Lcla/cy4/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1267 Lc4 Lcla/cy4/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1268 Lcla/cy4/a3nd/y Lcla/sm3/p Lcla/cy4/a3nd/a_53_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1269 Lcla/cy4/a3nd/a_45_21# Lcla/sm1/p Lcla/cy4/a3nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0.1944p ps=1.8u
+M1270 Lcla/cy4/a3nd/y Lcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.7776p pd=5.04u as=0 ps=0
+M1271 Lcla/cy4/a3nd/y Lcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1272 Lcla/cy4/a3nd/a_53_21# Lcla/sm2/p Lcla/cy4/a3nd/a_45_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1273 vdd Lcla/pg0/g Lcla/cy4/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1274 Lcla/cy4/a3nd/a_37_21# Lcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1275 vdd Lcla/sm2/p Lcla/cy4/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1276 Lcla/cy4/a1nd/a_21_21# Lcla/pg2/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1277 vdd Lcla/pg2/g Lcla/cy4/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1278 Lcla/cy4/a1nd/y Lcla/sm3/p Lcla/cy4/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1279 Lcla/cy4/a1nd/y Lcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1280 Lcla/cy3/o/i2 Lcla/cy3/a2nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1281 Lcla/cy3/o/i2 Lcla/cy3/a2nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1282 Lcla/cy3/o/a_29_69# Lcla/cy3/o/i2 Lcla/cy3/o/a_21_69# vdd pfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1283 Lcla/cy3/o/a_13_69# Lcla/pg2/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0 ps=0
+M1284 gnd Lcla/cy3/o/i1 Lcla/cy3/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=3.6u
+M1285 Lcla/cy3/o/y Lcla/cy3/o/i3 Lcla/cy3/o/a_29_69# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1286 Lcla/cy3/o/y Lcla/cy3/o/i2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1287 Lcla/cy3/o/y Lcla/pg2/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1288 gnd Lcla/cy3/o/i3 Lcla/cy3/o/y Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1289 Lcla/cy3/o/a_21_69# Lcla/cy3/o/i1 Lcla/cy3/o/a_13_69# vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1290 Lcla/cy3/a2nd/y Lcla/sm2/p Lcla/cy3/a2nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1291 vdd Lcla/sm1/p Lcla/cy3/a2nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.7128p ps=4.86u
+M1292 Lcla/cy3/a2nd/y Lcla/pg0/g vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1293 Lcla/cy3/a2nd/y Lcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1294 Lcla/cy3/a2nd/a_29_21# Lcla/pg0/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1295 Lcla/cy3/a2nd/a_37_21# Lcla/sm1/p Lcla/cy3/a2nd/a_29_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1296 Lcla/cy3/o/i3 Lcla/cy3/a3nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1297 Lcla/cy3/o/i3 Lcla/cy3/a3nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1298 Lcla/cy3/o/i1 Lcla/cy3/a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1299 Lcla/cy3/o/i1 Lcla/cy3/a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1300 Lcla/sm3/c Lcla/cy3/o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.648p pd=4.68u as=0 ps=0
+M1301 Lcla/sm3/c Lcla/cy3/o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.324p pd=3.24u as=0 ps=0
+M1302 Lcla/cy3/a3nd/y c0 Lcla/cy3/a3nd/a_53_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1303 Lcla/cy3/a3nd/a_45_21# Lcla/sm1/p Lcla/cy3/a3nd/a_37_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0.1944p ps=1.8u
+M1304 Lcla/cy3/a3nd/y Lcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.7776p pd=5.04u as=0 ps=0
+M1305 Lcla/cy3/a3nd/y c0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1306 Lcla/cy3/a3nd/a_53_21# Lcla/sm2/p Lcla/cy3/a3nd/a_45_21# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1307 vdd Lcla/sm0/p Lcla/cy3/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1308 Lcla/cy3/a3nd/a_37_21# Lcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1309 vdd Lcla/sm2/p Lcla/cy3/a3nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1310 Lcla/cy3/a1nd/a_21_21# Lcla/pg1/g gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1311 vdd Lcla/pg1/g Lcla/cy3/a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1312 Lcla/cy3/a1nd/y Lcla/sm2/p Lcla/cy3/a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1313 Lcla/cy3/a1nd/y Lcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1314 b0 Lcla/pg0/xx/a_13_41# Lcla/sm0/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1315 Lcla/pg0/xx/a_13_41# a0 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1316 a0 b0 Lcla/sm0/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.7128p ps=4.86u
+M1317 Lcla/sm0/p b0 Lcla/pg0/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1318 Lcla/sm0/p a0 b0 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1319 Lcla/pg0/xx/a_13_41# a0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1320 Lcla/pg0/g Lcla/pg0/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1321 Lcla/pg0/g Lcla/pg0/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1322 Lcla/pg0/gnd/a_21_21# b0 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1323 vdd b0 Lcla/pg0/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1324 Lcla/pg0/gnd/y a0 Lcla/pg0/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1325 Lcla/pg0/gnd/y a0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1326 b1 Lcla/pg1/xx/a_13_41# Lcla/sm1/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1327 Lcla/pg1/xx/a_13_41# a1 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1328 a1 b1 Lcla/sm1/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.7128p ps=4.86u
+M1329 Lcla/sm1/p b1 Lcla/pg1/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1330 Lcla/sm1/p a1 b1 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1331 Lcla/pg1/xx/a_13_41# a1 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1332 Lcla/pg1/g Lcla/pg1/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1333 Lcla/pg1/g Lcla/pg1/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1334 Lcla/pg1/gnd/a_21_21# b1 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1335 vdd b1 Lcla/pg1/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1336 Lcla/pg1/gnd/y a1 Lcla/pg1/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1337 Lcla/pg1/gnd/y a1 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1338 b2 Lcla/pg2/xx/a_13_41# Lcla/sm2/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1339 Lcla/pg2/xx/a_13_41# a2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1340 a2 b2 Lcla/sm2/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.7128p ps=4.86u
+M1341 Lcla/sm2/p b2 Lcla/pg2/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1342 Lcla/sm2/p a2 b2 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1343 Lcla/pg2/xx/a_13_41# a2 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1344 Lcla/pg2/g Lcla/pg2/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1345 Lcla/pg2/g Lcla/pg2/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1346 Lcla/pg2/gnd/a_21_21# b2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1347 vdd b2 Lcla/pg2/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1348 Lcla/pg2/gnd/y a2 Lcla/pg2/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1349 Lcla/pg2/gnd/y a2 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1350 b3 Lcla/pg3/xx/a_13_41# Lcla/sm3/p Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1351 Lcla/pg3/xx/a_13_41# a3 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1352 a3 b3 Lcla/sm3/p vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.7128p ps=4.86u
+M1353 Lcla/sm3/p b3 Lcla/pg3/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1354 Lcla/sm3/p a3 b3 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1355 Lcla/pg3/xx/a_13_41# a3 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1356 Lcla/pg3/g Lcla/pg3/gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1357 Lcla/pg3/g Lcla/pg3/gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1358 Lcla/pg3/gnd/a_21_21# b3 gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1359 vdd b3 Lcla/pg3/gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1360 Lcla/pg3/gnd/y a3 Lcla/pg3/gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0 ps=0
+M1361 Lcla/pg3/gnd/y a3 vdd vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1362 c0 Lcla/sm0/xx/a_13_41# s0 Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.1944p ps=1.8u
+M1363 Lcla/sm0/xx/a_13_41# Lcla/sm0/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1364 Lcla/sm0/p c0 s0 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1365 s0 c0 Lcla/sm0/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1366 s0 Lcla/sm0/p c0 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.324p ps=2.34u
+M1367 Lcla/sm0/xx/a_13_41# Lcla/sm0/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1368 Lcla/sm1/c Lcla/sm1/xx/a_13_41# s1 Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.1944p ps=1.8u
+M1369 Lcla/sm1/xx/a_13_41# Lcla/sm1/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1370 Lcla/sm1/p Lcla/sm1/c s1 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1371 s1 Lcla/sm1/c Lcla/sm1/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1372 s1 Lcla/sm1/p Lcla/sm1/c vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1373 Lcla/sm1/xx/a_13_41# Lcla/sm1/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1374 Lcla/sm2/c Lcla/sm2/xx/a_13_41# s2 Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.1944p ps=1.8u
+M1375 Lcla/sm2/xx/a_13_41# Lcla/sm2/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1376 Lcla/sm2/p Lcla/sm2/c s2 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1377 s2 Lcla/sm2/c Lcla/sm2/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1378 s2 Lcla/sm2/p Lcla/sm2/c vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1379 Lcla/sm2/xx/a_13_41# Lcla/sm2/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1380 Lcla/ld0/y s0 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1381 Lcla/ld0/y s0 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1382 Lcla/sm3/c Lcla/sm3/xx/a_13_41# s3 Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0.1944p ps=1.8u
+M1383 Lcla/sm3/xx/a_13_41# Lcla/sm3/p gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.1944p pd=1.8u as=0 ps=0
+M1384 Lcla/sm3/p Lcla/sm3/c s3 vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0.3888p ps=2.52u
+M1385 s3 Lcla/sm3/c Lcla/sm3/xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1386 s3 Lcla/sm3/p Lcla/sm3/c vdd pfet w=0.72u l=0.18u
++  ad=0 pd=0 as=0 ps=0
+M1387 Lcla/sm3/xx/a_13_41# Lcla/sm3/p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0 ps=0
+M1388 Lcla/ld1/y s1 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1389 Lcla/ld1/y s1 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1390 Lcla/ld3/y s3 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1391 Lcla/ld3/y s3 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1392 Lcla/ld2/y s2 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1393 Lcla/ld2/y s2 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+M1394 Lcla/ldc4/y Lc4 vdd vdd pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0 ps=0
+M1395 Lcla/ldc4/y Lc4 gnd Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0 ps=0
+C0 gnd a3 0.03167f
+C1 Hcla/cy4/o/i3 Hcla/cy4/o/i1 0.01311f
+C2 Hcla/cy4/a2nd/a_29_21# Hcla/pg1/g 0
+C3 Hcla/cy2/a1nd/a_21_21# gnd 0
+C4 Lcla/pg0/g Lcla/pg3/g 0.01392f
+C5 s4 Hcla/ld0/y 0.18332f
+C6 vdd Hcla/cy3/o/i1 0.38508f
+C7 gnd Lcla/cy3/o/i2 0.25405f
+C8 Hcla/pg1/gnd/y b5 0.02911f
+C9 Hcla/pg0/g Hcla/cy4/a3nd/y 0.01816f
+C10 b4 Hcla/pg0/gnd/y 0.02911f
+C11 Lcla/sm2/p Lcla/sm3/c 0.01433f
+C12 Lcla/cy3/a2nd/y Lcla/pg1/g 0.08694f
+C13 Lcla/cy4/o/i1 Lcla/sm3/p 0.19181f
+C14 Lcla/cy4/o/i3 Lcla/pg3/g 0.01395f
+C15 vdd Hcla/pg3/gnd/y 0.39356f
+C16 gnd Hcla/cy4/o/i2 0.24803f
+C17 Hcla/pg2/g Hcla/sm1/p 0.01352f
+C18 vdd a4 0.19374f
+C19 gnd Hcla/cy2/o/i2 0.23197f
+C20 Lcla/pg2/g Lcla/sm0/p 0.02663f
+C21 b6 Hcla/pg2/xx/a_13_41# 0.23336f
+C22 Hcla/cy4/a4nd/y Lc4 0.03903f
+C23 vdd Hcla/cy1/a1nd/y 0.39334f
+C24 vdd Lcla/sm0/p 0.70802f
+C25 gnd Lcla/pg3/gnd/a_21_21# 0
+C26 Lcla/cy3/a1nd/a_21_21# Lcla/pg1/g 0
+C27 gnd Hcla/sm2/xx/a_13_41# 0.13453f
+C28 Hcla/cy3/o/y Hcla/cy3/o/i3 0.01773f
+C29 a0 Lcla/pg0/xx/a_13_41# 0.1738f
+C30 Hcla/cy4/a2nd/a_29_21# Hcla/sm3/p 0.00168f
+C31 gnd a0 0.03167f
+C32 gnd Lcla/cy4/a1nd/a_21_21# 0
+C33 gnd Lcla/cy2/a1nd/y 0.08194f
+C34 gnd Hcla/sm0/xx/a_13_41# 0.13453f
+C35 Hcla/sm1/c Hcla/sm1/p 0.23516f
+C36 Lcla/pg1/xx/a_13_41# Lcla/sm1/p 0.15558f
+C37 Lcla/cy4/o/i1 Lcla/cy4/o/a_13_59# 0
+C38 gnd Lcla/cy3/a2nd/a_29_21# 0
+C39 Hcla/cy4/a3nd/a_45_21# Hcla/sm2/p 0
+C40 s1 Lcla/sm1/c 0.20577f
+C41 Hcla/cy3/o/i1 Hcla/cy3/o/a_13_69# 0
+C42 vdd Hcla/pg2/xx/a_13_41# 0.21038f
+C43 Hcla/cy3/a2nd/y Hcla/sm1/p 0.1709f
+C44 Lcla/sm1/c Lcla/cy2/o/i2 0.01498f
+C45 Lcla/pg1/g Lcla/cy2/o/y 0.03258f
+C46 vdd a7 0.19745f
+C47 gnd Hcla/pg0/xx/a_13_41# 0.13453f
+C48 Lcla/sm3/p s3 0.31951f
+C49 vdd Hcla/pg0/g 0.80311f
+C50 Lcla/cy4/o/y Lcla/cy4/o/a_37_59# 0
+C51 Hcla/cy3/a3nd/y Hcla/sm0/p 0.03665f
+C52 Hcla/cy2/o/y Hcla/sm2/c 0.15801f
+C53 Hcla/cy2/o/i1 Hcla/pg1/g 0.1262f
+C54 Lcla/sm0/p Lcla/pg3/g 0.20364f
+C55 Lcla/cy3/a2nd/y Lcla/sm2/p 0.03034f
+C56 Lcla/cy4/o/i1 Lcla/cy4/o/i3 0.01311f
+C57 Hcla/cy3/o/i3 Lc4 0.01514f
+C58 s5 Hcla/ld1/y 0.18332f
+C59 Hcla/pg3/xx/a_13_41# Hcla/sm3/p 0.15558f
+C60 Hcla/cy3/a2nd/a_29_21# Hcla/sm2/p 0.00168f
+C61 b4 Hcla/sm0/p 0.20577f
+C62 vdd Lcla/ld1/y 0.26846f
+C63 gnd Hcla/sm1/p 0.38477f
+C64 Lcla/sm3/c Lc4 0.20252f
+C65 b1 Lcla/sm1/p 0.20577f
+C66 Lcla/cy4/a4nd/y c0 0.03903f
+C67 Lcla/pg0/gnd/y b0 0.02911f
+C68 Hcla/cy4/a4nd/a_61_21# Hcla/cy4/a4nd/y 0
+C69 Hcla/cy2/a2nd/a_29_21# Hcla/sm0/p 0
+C70 Lcla/cy3/a1nd/y Lcla/sm1/p 0.08735f
+C71 gnd Hcla/sm3/xx/a_13_41# 0.13453f
+C72 a5 vdd 0.19374f
+C73 Hcla/cy4/o/i3 Hcla/cy4/a3nd/y 0.15761f
+C74 Lcla/sm2/p b2 0.20577f
+C75 gnd Lcla/cy4/a4nd/a_45_21# 0
+C76 vdd Lcla/pg3/gnd/y 0.39669f
+C77 Hcla/cy2/o/i2 Hcla/sm1/p 0
+C78 vdd Lcla/cy4/a2nd/y 0.53833f
+C79 Hcla/cy4/o/a_21_59# Hcla/pg3/g 0
+C80 Hcla/sm3/c Hcla/cy3/o/y 0.15801f
+C81 Hcla/cy4/a4nd/a_69_21# Hcla/sm3/p 0
+C82 Lcla/sm2/p Lcla/cy4/a4nd/y 0.20721f
+C83 vdd Lcla/cy2/o/a_13_59# 0
+C84 Hcla/cy2/o/a_21_59# Hcla/cy2/o/y 0
+C85 Lcla/sm2/c Lcla/sm1/p 0.04008f
+C86 Lcla/pg2/g Lcla/cy3/o/a_29_69# 0
+C87 Hcla/sm0/p Hcla/pg3/g 0.20364f
+C88 Hcla/cy4/o/y Hcla/cy4/o/i4 0.16882f
+C89 vdd Lcla/cy3/o/a_29_69# 0.00617f
+C90 gnd Lcla/cy3/o/i3 0.14948f
+C91 gnd Lcla/sm3/p 0.06364f
+C92 Lcla/sm3/c Lcla/sm3/xx/a_13_41# 0.23336f
+C93 Lcla/sm3/p a3 0.31991f
+C94 vdd Hcla/cy4/a2nd/y 0.53833f
+C95 Hcla/sm3/c Hcla/sm2/c 0.00756f
+C96 s4 Hcla/sm0/p 0.31951f
+C97 gnd Lcla/cy2/a1nd/a_21_21# 0
+C98 Lcla/sm1/p Lcla/sm1/c 0.23516f
+C99 Lcla/cy3/o/i3 Lcla/cy3/o/i2 0.14861f
+C100 Hcla/cy4/o/i3 vdd 0.37359f
+C101 Lcla/cy3/a3nd/a_45_21# Lcla/sm2/p 0
+C102 Hcla/cy3/o/y Hcla/sm2/p 0.01392f
+C103 Hcla/cy3/o/i1 Hcla/cy3/o/i2 0.20996f
+C104 vdd s0 0.20631f
+C105 vdd Lcla/pg1/xx/a_13_41# 0.21038f
+C106 Hcla/sm2/c s6 0.20577f
+C107 Hcla/cy3/o/i1 Hcla/pg2/g 0.14568f
+C108 vdd Lcla/ld2/y 0.26846f
+C109 Lcla/pg3/gnd/y Lcla/pg3/g 0.15761f
+C110 Lcla/cy2/o/y Lcla/cy2/o/i2 0.181f
+C111 gnd Lcla/pg2/gnd/y 0.07119f
+C112 Lcla/cy3/a3nd/a_45_21# Lcla/cy3/a3nd/y 0.00169f
+C113 gnd Hcla/cy3/a1nd/y 0.06336f
+C114 Hcla/sm2/c Hcla/sm2/p 0.23417f
+C115 Hcla/pg0/g Hcla/cy4/a1nd/y 0.0019f
+C116 gnd Lcla/pg0/g 0.47618f
+C117 Hcla/cy3/a3nd/a_53_21# Hcla/cy3/a3nd/y 0
+C118 vdd b3 0.2733f
+C119 Hcla/pg1/gnd/y Hcla/pg1/g 0.16994f
+C120 gnd Lcla/sm0/xx/a_13_41# 0.13453f
+C121 gnd Lcla/cy4/o/i3 0.42335f
+C122 gnd Lcla/cy4/o/i4 0.15171f
+C123 Hcla/cy4/a3nd/a_53_21# Hcla/sm1/p 0
+C124 Hcla/pg0/g Hcla/cy3/a2nd/a_37_21# 0.00253f
+C125 vdd Hcla/cy4/a4nd/y 0.80934f
+C126 gnd Hcla/cy2/a1nd/y 0.08194f
+C127 Lcla/cy2/a1nd/a_21_21# Lcla/cy2/a1nd/y 0
+C128 Lcla/cy3/o/i1 Lcla/cy3/o/a_21_69# 0
+C129 Hcla/pg1/g Lc4 0.04096f
+C130 vdd b5 0.15482f
+C131 Hcla/sm2/p Lc4 0.22064f
+C132 vdd Hcla/cy3/o/a_29_69# 0.00617f
+C133 vdd b1 0.15692f
+C134 gnd a1 0.03167f
+C135 Hcla/cy3/a2nd/y Hcla/cy3/o/i1 0.01473f
+C136 Hcla/cy4/o/y Hcla/pg3/g 0.01851f
+C137 vdd Lcla/ld3/y 0.26846f
+C138 Hcla/cy2/a1nd/a_21_21# Hcla/cy2/a1nd/y 0
+C139 vdd Lcla/cy3/a1nd/y 0.45103f
+C140 Lcla/cy3/a2nd/y Lcla/sm1/p 0.1709f
+C141 gnd Hcla/pg1/gnd/a_21_21# 0
+C142 Hcla/cy1/o/a_13_49# Hcla/cy1/o/i1 0
+C143 Lcla/cy2/o/i1 Lcla/cy2/o/y 0.00283f
+C144 Hcla/pg0/g Hcla/pg2/g 0.01528f
+C145 vdd Hcla/ld1/y 0.26745f
+C146 Hcla/pg1/g Hcla/cy4/o/i1 0.01311f
+C147 Hcla/sm2/p Hcla/cy4/o/i1 0.01311f
+C148 Hcla/cy4/a1nd/a_21_21# Hcla/cy4/a1nd/y 0
+C149 Lcla/cy4/o/i1 Lcla/cy4/a2nd/y 0.01433f
+C150 Lcla/sm0/p Lcla/cy2/a2nd/a_29_21# 0
+C151 Hcla/cy2/o/a_21_59# Hcla/pg1/g 0
+C152 Lcla/pg0/g a0 0.01352f
+C153 Lcla/cy3/o/i1 Lcla/cy3/o/y 0.00239f
+C154 Lcla/pg0/g Lcla/cy2/a1nd/y 0.0283f
+C155 gnd Hcla/cy3/a3nd/a_37_21# 0
+C156 gnd Hcla/cy3/o/i1 0.17773f
+C157 Lcla/pg3/g b3 0.07395f
+C158 Lcla/cy3/a2nd/a_29_21# Lcla/pg0/g 0
+C159 Lcla/sm2/p a2 0.31991f
+C160 Lcla/pg0/xx/a_13_41# Lcla/sm0/p 0.15558f
+C161 Lcla/pg1/g Lcla/cy4/a2nd/a_29_21# 0
+C162 vdd Lcla/sm2/c 0.38138f
+C163 gnd Hcla/pg3/gnd/y 0.06309f
+C164 gnd a4 0.02684f
+C165 Hcla/sm3/p Lc4 0.44501f
+C166 gnd Hcla/cy1/a1nd/y 0.10595f
+C167 Lcla/cy1/a1nd/y Lcla/cy1/a1nd/a_21_21# 0
+C168 gnd Lcla/sm0/p 0.15991f
+C169 Lcla/sm1/p Lcla/cy2/o/y 0
+C170 Lcla/sm1/xx/a_13_41# Lcla/sm1/c 0.23336f
+C171 Lcla/cy4/a4nd/y Lcla/sm1/p 0.21601f
+C172 vdd Hcla/cy3/o/i3 0.28566f
+C173 Hcla/cy3/a2nd/y Hcla/pg0/g 0.01662f
+C174 Hcla/cy4/a1nd/a_21_21# Hcla/pg2/g 0
+C175 Hcla/sm3/c Hc4 0.01433f
+C176 Hcla/sm3/p Hcla/cy4/o/i1 0.19181f
+C177 vdd Lcla/sm3/c 0.38722f
+C178 vdd Lcla/sm1/c 0.32301f
+C179 Hcla/cy3/a1nd/y Hcla/sm1/p 0.08735f
+C180 vdd Hcla/cy2/o/y 0.16513f
+C181 Lcla/cy4/a1nd/y Lcla/sm1/p 0.02622f
+C182 vdd Lcla/pg1/gnd/y 0.39623f
+C183 gnd Hcla/pg2/xx/a_13_41# 0.13453f
+C184 Lcla/cy3/a3nd/a_45_21# Lcla/sm1/p 0
+C185 vdd b7 0.2712f
+C186 gnd a7 0.02684f
+C187 Lcla/pg2/xx/a_13_41# b2 0.23336f
+C188 gnd Hcla/pg0/g 0.47557f
+C189 vdd Hcla/ld2/y 0.26745f
+C190 Hcla/cy3/o/i3 Hcla/cy3/o/a_13_69# 0.00169f
+C191 Hcla/cy2/a1nd/y Hcla/sm1/p 0.19067f
+C192 vdd b0 0.15692f
+C193 Lcla/sm0/p Lcla/cy2/a1nd/y 0.0019f
+C194 a0 Lcla/sm0/p 0.31991f
+C195 Hcla/cy2/a1nd/a_21_21# Hcla/pg0/g 0
+C196 gnd Lcla/pg0/gnd/a_21_21# 0
+C197 a4 Hcla/pg0/xx/a_13_41# 0.1738f
+C198 Hcla/cy2/o/i1 Hcla/sm0/p 0.32865f
+C199 gnd Lcla/ld1/y 0.16863f
+C200 Lcla/cy1/o/i1 Lcla/cy1/a1nd/y 0.16544f
+C201 Hcla/cy2/o/i2 Hcla/pg0/g 0.01392f
+C202 a6 b6 0.6518f
+C203 gnd Hcla/pg0/gnd/a_21_21# 0
+C204 Lcla/pg0/g Lcla/sm3/p 0.04133f
+C205 gnd a5 0.02684f
+C206 Hcla/sm2/p Hcla/cy4/a3nd/y 0.32215f
+C207 vdd Lcla/cy3/a2nd/y 0.54306f
+C208 Hcla/cy4/o/i3 Hcla/cy4/o/a_37_59# 0
+C209 Lcla/sm3/p Lcla/cy4/o/i3 0.01311f
+C210 gnd Hcla/cy3/a1nd/a_21_21# 0
+C211 gnd Hcla/cy4/a1nd/a_21_21# 0
+C212 Hcla/cy3/o/i1 Hcla/sm1/p 0.12575f
+C213 Hcla/cy3/a3nd/a_37_21# Hcla/sm1/p 0
+C214 Hcla/cy3/a3nd/y Lc4 0.1254f
+C215 Lcla/cy3/o/i1 Lcla/pg1/g 0
+C216 Lcla/sm2/c Lcla/sm2/xx/a_13_41# 0.23336f
+C217 Lcla/pg0/g Lcla/cy2/a1nd/a_21_21# 0
+C218 gnd Lcla/pg3/gnd/y 0.07119f
+C219 Hc4 Hcla/sm3/p 0
+C220 vdd Hcla/ld3/y 0.26745f
+C221 gnd Lcla/cy4/a2nd/y 0.1608f
+C222 Hcla/sm2/p b6 0.20577f
+C223 s7 Hcla/ld3/y 0.18291f
+C224 Hcla/sm3/c vdd 0.38587f
+C225 vdd Lcla/ld0/y 0.26824f
+C226 a3 Lcla/pg3/gnd/y 0.19108f
+C227 Lcla/pg1/g Lcla/cy2/o/a_21_59# 0
+C228 s7 Hcla/sm3/c 0.20577f
+C229 Hcla/cy3/o/a_29_69# Hcla/cy3/o/i2 0
+C230 Lcla/pg2/g b2 0.07395f
+C231 vdd a6 0.19279f
+C232 b6 Hcla/pg2/gnd/y 0.02911f
+C233 Hcla/cy3/o/a_29_69# Hcla/pg2/g 0
+C234 gnd Lcla/pg2/gnd/a_21_21# 0
+C235 vdd b2 0.17708f
+C236 gnd Lcla/pg1/gnd/a_21_21# 0
+C237 Hcla/cy2/a2nd/a_29_21# Lc4 0.00168f
+C238 Lcla/cy4/o/a_29_59# Lcla/cy4/o/i2 0
+C239 vdd s6 0.227f
+C240 gnd Hcla/cy4/a2nd/y 0.1608f
+C241 s3 Lcla/ld3/y 0.18291f
+C242 Hcla/cy4/a3nd/y Hcla/sm3/p 0.03846f
+C243 vdd Lcla/cy4/a4nd/y 0.80942f
+C244 vdd Lcla/cy2/o/y 0.16704f
+C245 Lcla/cy3/o/a_29_69# Lcla/cy3/o/i2 0
+C246 Hcla/cy4/o/i3 gnd 0.3993f
+C247 Lcla/pg3/gnd/y Lcla/pg3/gnd/a_21_21# 0
+C248 vdd Hcla/sm2/p 1.00378f
+C249 vdd Hcla/pg1/g 0.54949f
+C250 gnd s0 0.03275f
+C251 vdd Lcla/pg3/xx/a_13_41# 0.21038f
+C252 gnd Lcla/pg1/xx/a_13_41# 0.13453f
+C253 Lcla/cy2/a2nd/y Lcla/cy2/a2nd/a_37_21# 0
+C254 Hcla/cy4/a2nd/y Hcla/cy4/o/i2 0.15761f
+C255 Hcla/pg0/g Hcla/sm1/p 0.9264f
+C256 Hcla/cy2/a2nd/y Hcla/sm0/p 0.01601f
+C257 gnd Lcla/ld2/y 0.16863f
+C258 Lcla/cy4/a1nd/y Lcla/pg2/g 0.0283f
+C259 Lcla/cy4/o/i3 Lcla/cy4/o/i4 0.27185f
+C260 vdd Hcla/pg2/gnd/y 0.39356f
+C261 Lcla/sm2/p Lcla/cy3/o/y 0.01392f
+C262 Lcla/sm3/p Lcla/sm0/p 0.07234f
+C263 vdd Lcla/cy4/a1nd/y 0.44848f
+C264 Hcla/pg3/g Lc4 0.01392f
+C265 Lcla/cy3/o/i1 Lcla/sm2/p 0.03933f
+C266 Hcla/cy3/o/i3 Hcla/cy3/o/i2 0.14861f
+C267 Hcla/cy4/o/i3 Hcla/cy4/o/i2 0.25446f
+C268 s4 Lc4 0.20577f
+C269 Hcla/cy3/o/i3 Hcla/pg2/g 0.25701f
+C270 gnd b3 0.08442f
+C271 Hcla/cy3/a1nd/y Hcla/cy3/o/i1 0.17736f
+C272 Hcla/pg3/g Hcla/cy4/o/i1 0.18701f
+C273 a3 b3 0.65139f
+C274 Lcla/pg2/xx/a_13_41# a2 0.1738f
+C275 Lcla/cy2/a2nd/y c0 0.0297f
+C276 a5 Hcla/sm1/p 0.31991f
+C277 vdd Hcla/sm3/p 0.89031f
+C278 s3 Lcla/sm3/c 0.20577f
+C279 s7 Hcla/sm3/p 0.31951f
+C280 gnd Hcla/cy4/a4nd/y 0.07663f
+C281 gnd b5 0.0825f
+C282 Hcla/cy1/o/i1 Hcla/cy1/o/y 0.01141f
+C283 gnd b1 0.08471f
+C284 gnd Lcla/ld3/y 0.16863f
+C285 Lcla/cy4/a4nd/y Lcla/cy4/a4nd/a_69_21# 0
+C286 gnd Lcla/cy3/a1nd/y 0.07116f
+C287 Hcla/sm1/xx/a_13_41# s5 0.15558f
+C288 Hcla/sm0/p Lc4 1.41057f
+C289 Lcla/pg0/g Lcla/sm0/p 0.0618f
+C290 vdd Lcla/cy1/o/i1 0.27382f
+C291 gnd Hcla/ld1/y 0.16649f
+C292 Hcla/cy4/o/a_21_59# Hcla/cy4/o/i1 0
+C293 b3 Lcla/pg3/gnd/a_21_21# 0
+C294 Lcla/sm0/p Lcla/sm0/xx/a_13_41# 0.1738f
+C295 Lcla/cy4/o/i3 Lcla/sm0/p 0.01392f
+C296 Hcla/sm1/c Hcla/cy2/o/y 0.08694f
+C297 Hcla/cy4/a4nd/a_45_21# Hcla/sm2/p 0.00168f
+C298 Lcla/pg1/g c0 0.04096f
+C299 Lcla/cy4/o/i3 Lcla/cy4/o/a_37_59# 0
+C300 gnd Lcla/sm2/c 0.22821f
+C301 Hcla/cy1/a1nd/a_21_21# gnd 0
+C302 Hcla/cy4/o/i3 Hcla/sm1/p 0.01311f
+C303 vdd Hcla/ld0/y 0.26723f
+C304 Lcla/sm3/p Lcla/cy4/a2nd/y 0.04305f
+C305 gnd Hcla/cy3/o/i3 0.14948f
+C306 Lcla/pg2/g a2 0.01352f
+C307 vdd a2 0.19554f
+C308 gnd Lcla/sm3/c 0.21049f
+C309 gnd Lcla/sm1/c 0.23802f
+C310 Hcla/cy4/a4nd/a_53_21# Hcla/sm1/p 0
+C311 Lcla/cy2/a2nd/y Lcla/cy2/o/i2 0.16544f
+C312 vdd Hcla/cy4/o/i4 0.28954f
+C313 Hcla/cy2/a1nd/y Hcla/pg0/g 0.0283f
+C314 Lcla/sm2/p Lcla/pg1/g 0.80544f
+C315 gnd Hcla/cy2/o/y 0.37887f
+C316 vdd Hcla/cy1/o/i1 0.27374f
+C317 Lcla/cy2/o/i1 Lcla/cy2/o/a_21_59# 0
+C318 Lcla/cy4/a1nd/y Lcla/cy4/o/i1 0.15801f
+C319 a6 Hcla/pg2/g 0.01352f
+C320 gnd Lcla/pg1/gnd/y 0.07119f
+C321 Lcla/cy4/a4nd/y Lcla/cy4/a4nd/a_53_21# 0
+C322 gnd b7 0.08231f
+C323 Hcla/cy3/a1nd/y Hcla/cy3/a1nd/a_21_21# 0
+C324 vdd Hcla/cy3/a3nd/y 0.64906f
+C325 b0 Lcla/pg0/xx/a_13_41# 0.23336f
+C326 Hcla/sm2/p Hcla/cy3/o/i2 0.01352f
+C327 gnd Hcla/ld2/y 0.16649f
+C328 Hcla/cy4/a4nd/y Hcla/sm1/p 0.21601f
+C329 gnd b0 0.08471f
+C330 Hcla/pg1/g Hcla/cy3/o/i2 0
+C331 b5 Hcla/sm1/p 0.20577f
+C332 Hcla/cy2/a2nd/y Hcla/cy2/o/i1 0.08694f
+C333 Hcla/cy2/o/i2 Hcla/cy2/o/y 0.181f
+C334 Lcla/sm2/p Lcla/cy4/a3nd/y 0.32215f
+C335 Lcla/sm2/p c0 0.22064f
+C336 vdd b4 0.15482f
+C337 Hcla/sm2/p Hcla/pg2/g 0.05447f
+C338 Lcla/cy3/o/i1 Lcla/sm1/p 0.12575f
+C339 Hcla/pg1/g Hcla/pg2/g 0.01433f
+C340 Lcla/pg2/gnd/y Lcla/pg2/gnd/a_21_21# 0
+C341 Hcla/pg0/g Hcla/cy3/o/i1 0.01311f
+C342 a7 Hcla/pg3/gnd/y 0.19108f
+C343 Hcla/cy4/a1nd/y Hcla/sm3/p 0.16566f
+C344 Hcla/cy4/o/y Hcla/cy4/o/i1 0.00283f
+C345 Lcla/pg1/g Lcla/cy2/o/i2 0.18318f
+C346 Lcla/cy3/a3nd/y c0 0.1254f
+C347 Lcla/cy4/a4nd/a_61_21# Lcla/sm1/p 0
+C348 a4 Hcla/pg0/g 0.01352f
+C349 vdd Hcla/pg0/gnd/y 0.39356f
+C350 Hcla/pg2/gnd/y Hcla/pg2/g 0.15761f
+C351 Lcla/cy2/o/i1 Lcla/cy2/a2nd/y 0.08694f
+C352 vdd Lcla/cy1/o/y 0.15809f
+C353 Lcla/sm3/p b3 0.20577f
+C354 gnd Lcla/cy3/a2nd/y 0.13911f
+C355 Lcla/sm2/p s2 0.33926f
+C356 gnd Hcla/ld3/y 0.16649f
+C357 gnd Lcla/cy3/a1nd/a_21_21# 0
+C358 Hcla/sm3/c gnd 0.2064f
+C359 gnd Lcla/ld0/y 0.16863f
+C360 Lcla/cy3/a2nd/y Lcla/cy3/o/i2 0.15842f
+C361 Lcla/cy4/o/a_29_59# Lcla/pg3/g 0.00336f
+C362 vdd Hcla/pg3/g 0.28547f
+C363 a0 b0 0.6518f
+C364 Lcla/sm2/p Lcla/cy3/a3nd/y 0.32575f
+C365 Hcla/cy3/a2nd/y Hcla/pg1/g 0.08694f
+C366 Hcla/cy3/a2nd/y Hcla/sm2/p 0.03034f
+C367 Hcla/sm3/p Hcla/pg2/g 0.25496f
+C368 Hcla/sm1/xx/a_13_41# vdd 0.21038f
+C369 gnd a6 0.02684f
+C370 Hcla/cy2/o/i1 Lc4 0.01311f
+C371 gnd b2 0.08471f
+C372 s0 Lcla/sm0/xx/a_13_41# 0.15558f
+C373 Lcla/cy2/a2nd/y Lcla/sm1/p 0.17812f
+C374 gnd s6 0.03277f
+C375 vdd Hcla/pg1/xx/a_13_41# 0.21038f
+C376 vdd s4 0.21939f
+C377 Lcla/cy2/o/i1 Lcla/pg1/g 0.1262f
+C378 gnd Lcla/cy4/a4nd/y 0.07698f
+C379 gnd Lcla/cy2/o/y 0.37887f
+C380 Hcla/cy2/o/y Hcla/sm1/p 0
+C381 Lcla/pg1/xx/a_13_41# a1 0.1738f
+C382 Lcla/cy1/o/a_13_49# Lcla/cy1/o/i1 0
+C383 gnd Hcla/sm2/p 0.50849f
+C384 gnd Hcla/pg1/g 0.28156f
+C385 Hcla/cy2/o/a_21_59# Hcla/cy2/o/i1 0
+C386 gnd Lcla/cy1/a1nd/a_21_21# 0
+C387 Hcla/cy2/o/a_13_59# Hcla/cy2/o/i1 0
+C388 Lcla/pg2/g Lcla/cy3/o/a_21_69# 0
+C389 gnd Lcla/pg3/xx/a_13_41# 0.13453f
+C390 vdd Lcla/cy3/o/a_21_69# 0
+C391 Hcla/pg2/gnd/y Hcla/pg2/gnd/a_21_21# 0
+C392 Hcla/cy4/o/y Hc4 0.15801f
+C393 Lcla/cy4/o/i2 c0 0.03049f
+C394 a3 Lcla/pg3/xx/a_13_41# 0.1738f
+C395 gnd Hcla/pg2/gnd/y 0.06309f
+C396 vdd Hcla/sm0/p 0.70434f
+C397 gnd Lcla/cy4/a1nd/y 0.14152f
+C398 Lcla/cy2/o/i1 c0 0.01311f
+C399 s6 Hcla/sm2/xx/a_13_41# 0.15558f
+C400 Hcla/cy2/o/i2 Hcla/pg1/g 0.18318f
+C401 Lcla/pg1/g Lcla/sm1/p 0.45067f
+C402 Lcla/sm3/p Lcla/sm3/c 0.21849f
+C403 Lcla/cy3/a3nd/a_37_21# Lcla/sm2/p 0.00252f
+C404 Lcla/pg2/g Lcla/cy3/o/y 0.01833f
+C405 Lcla/cy3/o/i1 Lcla/pg2/g 0.14568f
+C406 vdd Lcla/cy3/o/y 0.1727f
+C407 Hcla/sm2/p Hcla/sm2/xx/a_13_41# 0.1738f
+C408 Hcla/cy4/a2nd/a_37_21# Hcla/cy4/a2nd/y 0
+C409 s0 Lcla/sm0/p 0.31951f
+C410 b1 a1 0.6518f
+C411 Lcla/cy1/a1nd/y c0 0.16485f
+C412 vdd Lcla/cy3/o/i1 0.38508f
+C413 Lcla/cy4/a2nd/y Lcla/cy4/a2nd/a_37_21# 0
+C414 b5 Hcla/pg1/gnd/a_21_21# 0
+C415 gnd Hcla/sm3/p 0.06143f
+C416 Hcla/cy2/a2nd/y Lc4 0.0297f
+C417 Lcla/sm1/p c0 0.41224f
+C418 Lcla/cy3/a2nd/a_37_21# Lcla/pg0/g 0.00253f
+C419 Lcla/cy4/a3nd/y Lcla/sm1/p 0.25325f
+C420 Hcla/cy3/a3nd/y Hcla/pg2/g 0.0123f
+C421 Lcla/cy4/a1nd/y Lcla/cy4/a1nd/a_21_21# 0
+C422 gnd Lcla/cy1/o/i1 0.18037f
+C423 Hcla/sm3/c Hcla/sm3/xx/a_13_41# 0.23336f
+C424 Hcla/cy4/a3nd/a_45_21# Hcla/cy4/a3nd/y 0.00169f
+C425 Hcla/cy4/o/a_29_59# Hcla/cy4/o/i2 0
+C426 gnd Hcla/cy4/a3nd/a_37_21# 0
+C427 Lcla/cy3/o/i1 Lcla/cy3/o/a_13_69# 0
+C428 Lcla/sm2/p Lcla/sm1/p 0.51848f
+C429 vdd Hcla/cy4/o/y 0.16992f
+C430 Lcla/cy3/a1nd/y Lcla/sm0/p 0.0019f
+C431 Lcla/cy2/o/i1 Lcla/cy2/o/i2 0.20136f
+C432 Hcla/cy1/o/a_13_49# Hcla/cy1/o/y 0
+C433 Hcla/sm2/p Hcla/sm1/p 0.51848f
+C434 Hcla/cy2/a2nd/a_37_21# Hcla/sm0/p 0.00253f
+C435 vdd Lcla/cy2/a2nd/y 0.54578f
+C436 Hcla/pg1/g Hcla/sm1/p 0.45067f
+C437 gnd Hcla/ld0/y 0.16649f
+C438 Lcla/cy1/o/a_13_49# Lcla/cy1/o/y 0
+C439 Lcla/cy3/a3nd/y Lcla/sm1/p 0.19434f
+C440 Lcla/pg0/g b0 0.00122f
+C441 Lcla/cy4/a3nd/a_45_21# Lcla/cy4/a3nd/y 0.00169f
+C442 gnd a2 0.03167f
+C443 Hcla/pg3/xx/a_13_41# vdd 0.21038f
+C444 Lcla/pg1/gnd/y a1 0.19108f
+C445 gnd Hcla/cy4/o/i4 0.15162f
+C446 s1 Lcla/sm1/p 0.31951f
+C447 Hcla/cy4/o/i1 Lc4 0.01352f
+C448 Hcla/cy3/o/i3 Hcla/cy3/o/i1 0.17156f
+C449 gnd Hcla/cy1/o/i1 0.18027f
+C450 Hcla/cy1/a1nd/a_21_21# Hcla/cy1/a1nd/y 0
+C451 Hcla/cy4/a1nd/y Hcla/sm0/p 0.13979f
+C452 Lcla/sm1/p Lcla/cy2/o/i2 0
+C453 Lcla/sm2/p Lcla/pg2/xx/a_13_41# 0.15558f
+C454 Lcla/sm3/p Lcla/cy4/a4nd/y 0.04495f
+C455 gnd Hcla/cy3/a3nd/y 0.16163f
+C456 Lcla/pg2/g Lcla/pg1/g 0.01433f
+C457 Lcla/pg0/g Lcla/cy3/a2nd/y 0.01662f
+C458 Lcla/cy4/a3nd/a_45_21# Lcla/sm2/p 0
+C459 Hcla/sm3/p Hcla/sm1/p 0.40814f
+C460 vdd Lcla/pg1/g 0.54949f
+C461 Hcla/cy3/a3nd/a_45_21# Hcla/sm1/p 0
+C462 Hcla/cy4/o/i4 Hcla/cy4/o/i2 0.00789f
+C463 Lcla/sm0/p Lcla/sm1/c 0.33455f
+C464 Lcla/sm3/p Lcla/pg3/xx/a_13_41# 0.15558f
+C465 Hcla/sm3/xx/a_13_41# Hcla/sm3/p 0.1738f
+C466 Lcla/ldc4/y Lc4 0.18291f
+C467 gnd b4 0.0825f
+C468 vdd Hcla/cy2/o/i1 0.27481f
+C469 Hcla/sm1/xx/a_13_41# Hcla/sm1/c 0.23336f
+C470 a5 b5 0.6518f
+C471 Lcla/pg2/gnd/y b2 0.02911f
+C472 Lcla/cy4/a1nd/y Lcla/sm3/p 0.16566f
+C473 b7 Hcla/pg3/gnd/y 0.02911f
+C474 Hcla/cy2/a2nd/a_29_21# gnd 0
+C475 Lcla/pg3/gnd/y b3 0.02911f
+C476 Lcla/cy3/a3nd/a_37_21# Lcla/sm1/p 0
+C477 vdd Hcla/cy3/o/a_21_69# 0
+C478 gnd Hcla/pg0/gnd/y 0.06309f
+C479 Hcla/sm0/p Hcla/pg2/g 0.02663f
+C480 Lcla/pg2/g c0 0.0279f
+C481 Hcla/cy1/o/a_13_49# vdd 0
+C482 gnd Lcla/cy1/o/y 0.31137f
+C483 vdd c0 0.58233f
+C484 Hcla/cy4/a3nd/a_37_21# Hcla/sm1/p 0
+C485 vdd Lcla/cy4/a3nd/y 0.65342f
+C486 gnd Lcla/cy4/a2nd/a_29_21# 0
+C487 b0 Lcla/sm0/p 0.20577f
+C488 Hcla/cy3/a1nd/y Hcla/sm2/p 0.19108f
+C489 Hcla/cy3/a1nd/y Hcla/pg1/g 0.02911f
+C490 Lcla/cy2/o/i1 Lcla/sm1/p 0.12656f
+C491 Lcla/pg1/g Lcla/pg3/g 0
+C492 b1 Lcla/pg1/gnd/a_21_21# 0
+C493 Lcla/cy4/o/i3 Lcla/cy4/a4nd/y 0.15191f
+C494 Lcla/cy4/a4nd/y Lcla/cy4/o/i4 0.15842f
+C495 Hcla/sm1/c Hcla/sm0/p 0.33455f
+C496 gnd Hcla/pg3/g 0.20283f
+C497 Lcla/pg2/g Lcla/sm2/p 0.05447f
+C498 gnd Hcla/sm1/xx/a_13_41# 0.13453f
+C499 vdd s2 0.22796f
+C500 vdd Lcla/sm2/p 1.0058f
+C501 Lcla/cy4/o/a_21_59# Lcla/pg3/g 0
+C502 b7 a7 0.65139f
+C503 Hcla/cy4/o/i3 Hcla/cy4/a4nd/y 0.15191f
+C504 Lcla/cy4/a1nd/y Lcla/pg0/g 0.0019f
+C505 gnd Hcla/pg1/xx/a_13_41# 0.13453f
+C506 gnd s4 0.04512f
+C507 Lcla/pg2/g Lcla/cy3/a3nd/y 0.0123f
+C508 vdd Lcla/cy3/a3nd/y 0.64906f
+C509 Hcla/pg3/g Hcla/cy4/o/i2 0.21801f
+C510 b4 Hcla/pg0/xx/a_13_41# 0.23336f
+C511 c0 Lcla/pg3/g 0.01392f
+C512 Lcla/pg1/xx/a_13_41# b1 0.23336f
+C513 Hcla/cy4/a4nd/a_53_21# Hcla/cy4/a4nd/y 0
+C514 vdd Hcla/cy2/a2nd/y 0.54578f
+C515 s1 Lcla/sm1/xx/a_13_41# 0.15558f
+C516 vdd Hcla/cy3/o/y 0.1727f
+C517 Hcla/cy3/a3nd/y Hcla/sm1/p 0.19434f
+C518 vdd s1 0.24212f
+C519 gnd Hcla/sm0/p 0.15748f
+C520 b0 Lcla/pg0/gnd/a_21_21# 0
+C521 Hcla/cy3/a3nd/a_37_21# Hcla/sm2/p 0.00252f
+C522 Hcla/pg1/g Hcla/cy3/o/i1 0
+C523 Hcla/sm2/p Hcla/cy3/o/i1 0.03933f
+C524 vdd Lcla/cy2/o/i2 0.25622f
+C525 vdd Lcla/pg0/gnd/y 0.39669f
+C526 Lcla/sm2/p Lcla/pg3/g 0.05086f
+C527 Lcla/cy4/o/i1 Lcla/pg1/g 0.01311f
+C528 Lcla/sm0/p Lcla/cy4/a4nd/y 0.02115f
+C529 vdd Hcla/sm2/c 0.3759f
+C530 Lcla/pg0/g Lcla/cy1/o/i1 0.10588f
+C531 Hcla/sm0/xx/a_13_41# s4 0.15558f
+C532 Lcla/sm0/p Lcla/cy1/a1nd/a_21_21# 0
+C533 gnd Lcla/cy3/o/y 0.47066f
+C534 Lcla/cy4/o/a_21_59# Lcla/cy4/o/i1 0
+C535 a6 Hcla/pg2/xx/a_13_41# 0.1738f
+C536 Hcla/pg1/gnd/y vdd 0.39356f
+C537 Hcla/cy4/o/a_37_59# Hcla/cy4/o/y 0
+C538 Lcla/pg1/gnd/y Lcla/pg1/gnd/a_21_21# 0
+C539 gnd Lcla/cy3/o/i1 0.17872f
+C540 Lcla/cy4/a3nd/a_45_21# Lcla/sm1/p 0
+C541 gnd Hcla/pg3/gnd/a_21_21# 0
+C542 Lcla/cy4/a1nd/y Lcla/sm0/p 0.13979f
+C543 vdd Lc4 0.8914f
+C544 Lcla/cy4/a3nd/a_37_21# Lcla/sm2/p 0.00252f
+C545 Hcla/cy4/a2nd/a_37_21# Hcla/pg1/g 0.00253f
+C546 Lcla/cy4/o/i1 c0 0.01352f
+C547 Lcla/cy3/o/y Lcla/cy3/o/i2 0.19613f
+C548 Lcla/cy3/o/i1 Lcla/cy3/o/i2 0.20996f
+C549 Lcla/pg2/gnd/y a2 0.19108f
+C550 Hcla/sm0/xx/a_13_41# Hcla/sm0/p 0.1738f
+C551 Hcla/sm2/p Hcla/pg2/xx/a_13_41# 0.15558f
+C552 Hcla/pg3/g Hcla/sm1/p 0.01311f
+C553 vdd Lcla/cy4/o/i2 0.24731f
+C554 Hcla/sm1/xx/a_13_41# Hcla/sm1/p 0.1738f
+C555 Hcla/sm2/p Hcla/pg0/g 0.23847f
+C556 Hcla/cy4/a2nd/a_29_21# gnd 0
+C557 s2 Lcla/sm2/xx/a_13_41# 0.15558f
+C558 Lcla/sm2/p Lcla/sm2/xx/a_13_41# 0.1738f
+C559 Hcla/pg1/g Hcla/pg0/g 0.02744f
+C560 vdd Hcla/cy4/o/i1 0.3846f
+C561 vdd Lcla/cy2/o/i1 0.27658f
+C562 Lcla/cy4/o/y Lc4 0.15801f
+C563 Hcla/pg1/xx/a_13_41# Hcla/sm1/p 0.15558f
+C564 Hcla/sm0/p Hcla/pg0/xx/a_13_41# 0.15558f
+C565 Hcla/cy2/o/a_13_59# vdd 0
+C566 Hcla/cy2/a2nd/a_37_21# Hcla/cy2/a2nd/y 0
+C567 Lcla/sm3/p Lcla/cy4/a2nd/a_29_21# 0.00168f
+C568 vdd s5 0.24208f
+C569 gnd Hcla/cy4/o/y 0.62945f
+C570 Lcla/sm2/p Lcla/cy4/o/i1 0.01311f
+C571 Hcla/cy3/o/a_21_69# Hcla/pg2/g 0
+C572 Lcla/cy4/o/y Lcla/cy4/o/i2 0.02078f
+C573 vdd Lcla/sm3/xx/a_13_41# 0.21038f
+C574 gnd Lcla/cy2/a2nd/y 0.11368f
+C575 vdd Lcla/cy1/a1nd/y 0.39475f
+C576 vdd Lcla/ldc4/y 0.26846f
+C577 Lcla/sm1/p Lcla/sm1/xx/a_13_41# 0.1738f
+C578 a5 Hcla/pg1/g 0.01352f
+C579 Lcla/pg2/g Lcla/sm1/p 0.01352f
+C580 Hcla/sm0/p Hcla/sm1/p 0.73437f
+C581 vdd Lcla/sm1/p 0.97391f
+C582 a7 Hcla/sm3/p 0.31991f
+C583 Hcla/cy4/o/y Hcla/cy4/o/i2 0.02078f
+C584 Hcla/pg3/xx/a_13_41# gnd 0.13453f
+C585 Hcla/pg1/g Hcla/cy3/a1nd/a_21_21# 0
+C586 Hcla/pg0/g Hcla/sm3/p 0.04133f
+C587 Lcla/pg1/gnd/y b1 0.02911f
+C588 Lcla/cy4/o/i2 Lcla/pg3/g 0.21801f
+C589 Lcla/pg2/gnd/a_21_21# b2 0
+C590 Lcla/sm2/p Lcla/cy4/a4nd/a_53_21# 0
+C591 Lcla/cy4/o/i3 Lcla/cy4/o/a_29_59# 0
+C592 s0 Lcla/ld0/y 0.18332f
+C593 Lcla/pg0/g Lcla/cy1/o/y 0.16131f
+C594 Lcla/sm2/c Lcla/sm1/c 0.18833f
+C595 Lcla/sm2/c Lcla/sm3/c 0.00756f
+C596 gnd Lcla/pg1/g 0.2817f
+C597 Hcla/sm2/p Hcla/cy4/a2nd/y 0.17765f
+C598 Hcla/pg1/g Hcla/cy4/a2nd/y 0.01662f
+C599 c0 Lcla/cy2/a2nd/a_29_21# 0.00168f
+C600 Lcla/cy3/o/a_21_69# Lcla/cy3/o/i3 0.00169f
+C601 Hcla/cy3/o/y Hcla/cy3/o/i2 0.19613f
+C602 vdd Hc4 0.28458f
+C603 gnd Hcla/cy2/o/i1 0.1794f
+C604 s7 Hc4 0.19856f
+C605 Hc4 Hcla/ldc4/y 0.18291f
+C606 Hcla/cy1/a1nd/y Hcla/cy1/o/i1 0.16544f
+C607 vdd Hcla/cy1/o/y 0.15585f
+C608 Hcla/cy3/o/y Hcla/pg2/g 0.01833f
+C609 vdd Lcla/pg2/xx/a_13_41# 0.21038f
+C610 gnd Hcla/cy3/a2nd/a_29_21# 0
+C611 Hcla/cy4/o/i3 Hcla/sm2/p 0.11506f
+C612 Lcla/sm1/p Lcla/pg3/g 0.01311f
+C613 Lcla/cy3/o/i2 Lcla/pg1/g 0
+C614 gnd c0 0.25079f
+C615 gnd Lcla/cy4/a3nd/y 0.0668f
+C616 vdd Hcla/cy4/a3nd/y 0.65319f
+C617 a4 b4 0.6518f
+C618 Hcla/cy2/o/i2 Hcla/cy2/o/i1 0.20136f
+C619 Lcla/cy3/o/y Lcla/cy3/o/i3 0.01773f
+C620 Lcla/sm1/p Lcla/cy4/a4nd/a_69_21# 0.00169f
+C621 Lcla/cy4/o/i1 Lcla/cy4/o/i2 0.27664f
+C622 Hcla/cy4/a4nd/a_53_21# Hcla/sm2/p 0
+C623 Lcla/cy3/a1nd/y Lcla/cy3/a1nd/a_21_21# 0
+C624 Lcla/cy3/o/i1 Lcla/cy3/o/i3 0.17156f
+C625 Hcla/cy4/a1nd/y Hcla/cy4/o/i1 0.15801f
+C626 Hcla/cy4/a2nd/y Hcla/sm3/p 0.04305f
+C627 Lcla/cy4/a3nd/a_37_21# Lcla/sm1/p 0
+C628 a4 Hcla/pg0/gnd/y 0.19108f
+C629 Hcla/cy3/a1nd/y Hcla/sm0/p 0.0019f
+C630 vdd b6 0.17509f
+C631 Hcla/cy1/o/i1 Hcla/pg0/g 0.10588f
+C632 Hcla/cy4/o/i3 Hcla/sm3/p 0.01311f
+C633 gnd s2 0.03283f
+C634 Lcla/pg3/xx/a_13_41# b3 0.23336f
+C635 Lcla/cy3/a2nd/a_37_21# Lcla/cy3/a2nd/y 0
+C636 gnd Lcla/sm2/p 0.54865f
+C637 Hcla/pg2/g Lc4 0.0279f
+C638 Hcla/cy4/a4nd/y Hcla/sm2/p 0.20721f
+C639 s3 Lc4 0.19856f
+C640 Hcla/cy4/o/i3 Hcla/cy4/o/a_29_59# 0
+C641 Hcla/sm1/c Hcla/sm2/c 0.18833f
+C642 b5 Hcla/pg1/g 0.00122f
+C643 vdd Lcla/sm1/xx/a_13_41# 0.21038f
+C644 gnd Lcla/cy3/a3nd/y 0.16197f
+C645 Hcla/pg3/g Hcla/pg3/gnd/y 0.15761f
+C646 Hcla/cy2/a1nd/y Hcla/sm0/p 0.0019f
+C647 Hcla/cy4/a3nd/a_45_21# Hcla/sm1/p 0
+C648 Lcla/cy4/o/i1 Lcla/sm1/p 0.00367f
+C649 vdd Lcla/pg2/g 0.38942f
+C650 b4 Hcla/pg0/g 0.00122f
+C651 Hcla/cy3/a3nd/a_53_21# Hcla/sm1/p 0
+C652 Lcla/sm2/p Lcla/cy3/o/i2 0.01352f
+C653 gnd Hcla/cy2/a2nd/y 0.11368f
+C654 gnd Hcla/cy3/o/y 0.46398f
+C655 Hcla/sm1/c Lc4 0.02108f
+C656 s7 vdd 0.2172f
+C657 Lcla/pg0/g Lcla/cy3/o/i1 0.01311f
+C658 vdd Hcla/ldc4/y 0.26745f
+C659 gnd s1 0.03848f
+C660 Hcla/pg0/g Hcla/pg0/gnd/y 0.16994f
+C661 Lcla/sm2/c Lcla/cy2/o/y 0.15801f
+C662 gnd Lcla/cy2/o/i2 0.23197f
+C663 Hcla/cy2/o/i1 Hcla/sm1/p 0.12656f
+C664 gnd Lcla/pg0/gnd/y 0.07119f
+C665 b4 Hcla/pg0/gnd/a_21_21# 0
+C666 Hcla/cy4/a4nd/y Hcla/sm3/p 0.04495f
+C667 Hcla/cy4/a4nd/a_69_21# Hcla/sm1/p 0.00169f
+C668 Hcla/cy2/a2nd/y Hcla/cy2/o/i2 0.16544f
+C669 Lcla/sm1/p Lcla/cy4/a4nd/a_53_21# 0
+C670 s3 Lcla/sm3/xx/a_13_41# 0.15558f
+C671 vdd Lcla/cy4/o/y 0.17184f
+C672 gnd Hcla/sm2/c 0.22579f
+C673 Lcla/cy3/a2nd/a_29_21# Lcla/sm2/p 0.00168f
+C674 a7 Hcla/pg3/g 0.01352f
+C675 vdd Lcla/cy3/o/a_13_69# 0
+C676 Hcla/sm2/p Hcla/cy3/o/i3 0.04096f
+C677 Hcla/pg1/gnd/y gnd 0.06309f
+C678 Hcla/pg0/gnd/a_21_21# Hcla/pg0/gnd/y 0
+C679 a4 Hcla/sm0/p 0.31991f
+C680 Hcla/pg1/g Hcla/cy3/o/i3 0.07157f
+C681 Lcla/sm1/c Lcla/cy2/o/y 0.08694f
+C682 Hcla/pg0/g Hcla/pg3/g 0.01392f
+C683 Hcla/sm1/c s5 0.20577f
+C684 vdd Hcla/cy3/o/a_13_69# 0
+C685 Hcla/cy1/a1nd/y Hcla/sm0/p 0.0283f
+C686 vdd Lcla/pg3/g 0.28547f
+C687 Hcla/cy4/o/i3 Hcla/cy4/o/i4 0.27185f
+C688 gnd Lc4 0.43394f
+C689 gnd Lcla/cy3/a3nd/a_37_21# 0
+C690 Hcla/cy2/o/y Hcla/pg1/g 0.03258f
+C691 Lcla/cy3/o/i3 Lcla/pg1/g 0.07157f
+C692 Lcla/sm3/p Lcla/pg1/g 0.18367f
+C693 s6 Hcla/ld2/y 0.18332f
+C694 gnd Lcla/cy4/o/i2 0.24763f
+C695 Hcla/sm2/c Hcla/sm2/xx/a_13_41# 0.23336f
+C696 Hcla/pg3/gnd/a_21_21# Hcla/pg3/gnd/y 0
+C697 gnd Hcla/cy4/o/i1 0.21856f
+C698 Lcla/pg0/gnd/y a0 0.19108f
+C699 Lcla/cy4/a3nd/a_53_21# Lcla/cy4/a3nd/y 0
+C700 gnd Lcla/cy2/o/i1 0.1794f
+C701 Hcla/cy4/o/i2 Lc4 0.03049f
+C702 Lcla/cy4/o/y Lcla/pg3/g 0.01851f
+C703 Hcla/pg0/g Hcla/sm0/p 0.0618f
+C704 Lcla/cy3/o/i3 c0 0.01514f
+C705 Lcla/sm3/p c0 0.44501f
+C706 gnd s5 0.03446f
+C707 a5 Hcla/pg1/xx/a_13_41# 0.1738f
+C708 Lcla/sm3/p Lcla/cy4/a3nd/y 0.03846f
+C709 gnd Lcla/sm3/xx/a_13_41# 0.13453f
+C710 vdd Lcla/sm2/xx/a_13_41# 0.21038f
+C711 gnd Lcla/cy1/a1nd/y 0.1125f
+C712 Hcla/cy4/o/i1 Hcla/cy4/o/i2 0.27664f
+C713 Hcla/cy2/a2nd/y Hcla/sm1/p 0.17812f
+C714 Lcla/cy4/a4nd/a_45_21# Lcla/sm2/p 0.00168f
+C715 Hcla/cy4/a4nd/y Hcla/cy4/o/i4 0.15842f
+C716 gnd Lcla/ldc4/y 0.16863f
+C717 Hcla/sm0/xx/a_13_41# Lc4 0.23336f
+C718 Lcla/pg0/g Lcla/pg1/g 0.02744f
+C719 Hcla/cy1/o/y Hcla/sm1/c 0.15801f
+C720 gnd Lcla/sm1/p 0.40484f
+C721 b7 Hcla/sm3/p 0.20577f
+C722 vdd Lcla/cy4/o/i1 0.38634f
+C723 vdd Hcla/cy4/a1nd/y 0.4463f
+C724 Lcla/sm2/p Lcla/cy3/o/i3 0.04096f
+C725 Lcla/sm2/p Lcla/sm3/p 0.51306f
+C726 b6 Hcla/pg2/g 0.07395f
+C727 Lcla/cy2/o/i1 Lcla/cy2/a1nd/y 0.15761f
+C728 Hcla/sm3/c Hcla/sm2/p 0.01433f
+C729 Hcla/sm2/c Hcla/sm1/p 0.04008f
+C730 Hcla/cy4/o/a_13_59# Hcla/cy4/o/i1 0
+C731 Hcla/cy4/o/i3 Hcla/pg3/g 0.01395f
+C732 Hcla/cy2/o/i1 Hcla/cy2/a1nd/y 0.15761f
+C733 Lcla/pg1/g a1 0.01352f
+C734 Lcla/cy3/a3nd/y Lcla/cy3/o/i3 0.15842f
+C735 Lcla/sm0/p Lcla/cy2/a2nd/y 0.01601f
+C736 a6 Hcla/sm2/p 0.31991f
+C737 Lcla/pg0/g c0 0.19871f
+C738 Lcla/pg0/g Lcla/cy4/a3nd/y 0.01816f
+C739 Lcla/cy4/o/y Lcla/cy4/o/i1 0.00283f
+C740 Hcla/sm2/p s6 0.33926f
+C741 Lcla/sm0/xx/a_13_41# c0 0.23336f
+C742 Lcla/cy3/a3nd/a_53_21# Lcla/cy3/a3nd/y 0
+C743 Lcla/cy4/o/i3 c0 0.01352f
+C744 Lcla/cy4/o/i3 Lcla/cy4/a3nd/y 0.15761f
+C745 a6 Hcla/pg2/gnd/y 0.19108f
+C746 vdd Hcla/cy3/o/i2 0.24899f
+C747 gnd Hc4 0.16413f
+C748 Hcla/sm1/p Lc4 0.41224f
+C749 gnd Hcla/cy1/o/y 0.30786f
+C750 vdd Hcla/pg2/g 0.38927f
+C751 vdd s3 0.21724f
+C752 gnd Lcla/pg2/xx/a_13_41# 0.13453f
+C753 vdd Lcla/cy1/o/a_13_49# 0
+C754 Hcla/pg1/g Hcla/sm2/p 0.80544f
+C755 Lcla/cy4/o/i1 Lcla/pg3/g 0.18701f
+C756 Lcla/cy2/a1nd/y Lcla/sm1/p 0.19067f
+C757 Lcla/pg0/g Lcla/sm2/p 0.23847f
+C758 Hcla/sm3/c Hcla/sm3/p 0.21849f
+C759 Hcla/cy4/o/i1 Hcla/sm1/p 0.00367f
+C760 Hcla/cy4/o/i3 Hcla/sm0/p 0.01392f
+C761 Lcla/sm0/p Lcla/cy2/a2nd/a_37_21# 0.00253f
+C762 Hcla/cy3/o/i3 Hcla/cy3/a3nd/y 0.15842f
+C763 gnd Hcla/cy4/a3nd/y 0.06668f
+C764 Lcla/sm0/p Lcla/pg1/g 0.03354f
+C765 Lcla/cy3/o/a_29_69# Lcla/cy3/o/y 0
+C766 Lcla/sm2/p Lcla/cy4/o/i3 0.11506f
+C767 Hcla/cy3/o/i1 Hcla/cy3/o/a_21_69# 0
+C768 Hcla/pg3/xx/a_13_41# a7 0.1738f
+C769 vdd Hcla/sm1/c 0.31769f
+C770 s5 Hcla/sm1/p 0.31951f
+C771 b6 Hcla/pg2/gnd/a_21_21# 0
+C772 Lcla/sm3/p Lc4 0.01459f
+C773 gnd b6 0.0825f
+C774 b5 Hcla/pg1/xx/a_13_41# 0.23336f
+C775 Hcla/cy3/a2nd/y vdd 0.54306f
+C776 Hcla/sm2/p Hcla/sm3/p 0.51306f
+C777 Hcla/cy3/a3nd/a_45_21# Hcla/sm2/p 0
+C778 Hcla/pg1/g Hcla/sm3/p 0.18367f
+C779 Lcla/sm0/p c0 1.41057f
+C780 Lcla/pg0/g Lcla/cy2/o/i2 0.01392f
+C781 Lcla/pg0/g Lcla/pg0/gnd/y 0.16994f
+C782 gnd Lcla/sm1/xx/a_13_41# 0.13453f
+C783 vdd Lcla/pg0/xx/a_13_41# 0.21038f
+C784 Hcla/cy4/a4nd/y Hcla/sm0/p 0.02115f
+C785 Lcla/sm1/c Lcla/cy1/o/y 0.15801f
+C786 Hcla/cy4/a4nd/a_61_21# Hcla/sm1/p 0
+C787 gnd Lcla/pg2/g 0.17194f
+C788 Lcla/pg1/g Lcla/cy4/a2nd/a_37_21# 0.00253f
+C789 Hcla/cy2/o/i1 Hcla/pg0/g 0.01352f
+C790 gnd vdd 2.36754f
+C791 s7 gnd 0.03237f
+C792 Hcla/cy3/a2nd/a_29_21# Hcla/pg0/g 0
+C793 vdd a3 0.20028f
+C794 Lcla/cy4/a4nd/a_45_21# Lcla/sm1/p 0
+C795 Hcla/cy3/a1nd/y Lc4 0.01392f
+C796 gnd Hcla/ldc4/y 0.16649f
+C797 Hcla/cy4/a3nd/a_37_21# Hcla/sm2/p 0.00252f
+C798 Lcla/sm3/p Lcla/sm3/xx/a_13_41# 0.1738f
+C799 Lcla/cy4/a3nd/a_53_21# Lcla/sm1/p 0
+C800 Lcla/sm2/p Lcla/sm0/p 0.33008f
+C801 Lcla/pg2/g Lcla/cy3/o/i2 0.184f
+C802 vdd Lcla/cy3/o/i2 0.24899f
+C803 Hcla/cy3/o/y Hcla/cy3/o/i1 0.00239f
+C804 Hcla/cy4/o/i3 Hcla/cy4/o/y 0.0364f
+C805 a2 b2 0.6518f
+C806 Lcla/cy3/a3nd/y Lcla/sm0/p 0.03665f
+C807 Lcla/sm3/p Lcla/sm1/p 0.40814f
+C808 vdd Hcla/cy4/o/i2 0.24297f
+C809 gnd Lcla/cy4/o/y 0.62949f
+C810 vdd Hcla/cy2/o/i2 0.25603f
+C811 Hcla/pg1/gnd/y Hcla/pg1/gnd/a_21_21# 0
+C812 Lcla/cy3/a1nd/y Lcla/cy3/o/i1 0.17736f
+C813 b7 Hcla/pg3/g 0.07395f
+C814 Lcla/cy2/o/i1 Lcla/pg0/g 0.01352f
+C815 Lcla/cy4/o/i2 Lcla/cy4/o/i4 0.00789f
+C816 Lcla/cy3/a3nd/a_53_21# Lcla/sm1/p 0
+C817 Lcla/cy4/a2nd/y Lcla/pg1/g 0.01662f
+C818 Lcla/cy4/o/i3 Lcla/cy4/o/i2 0.25446f
+C819 vdd Hcla/sm2/xx/a_13_41# 0.21038f
+C820 Hcla/cy1/a1nd/a_21_21# Hcla/sm0/p 0
+C821 Hcla/cy4/a1nd/y Hcla/pg2/g 0.0283f
+C822 Lcla/pg2/g Lcla/cy4/a1nd/a_21_21# 0
+C823 Hcla/cy4/a3nd/y Hcla/sm1/p 0.25325f
+C824 gnd Lcla/pg3/g 0.20283f
+C825 Hcla/cy4/a3nd/a_53_21# Hcla/cy4/a3nd/y 0
+C826 vdd a0 0.19649f
+C827 vdd Lcla/cy2/a1nd/y 0.45148f
+C828 vdd Hcla/sm0/xx/a_13_41# 0.21038f
+C829 a3 Lcla/pg3/g 0.01352f
+C830 Hcla/cy4/o/a_13_59# vdd 0
+C831 Hcla/sm2/p Hcla/cy3/a3nd/y 0.32575f
+C832 Lcla/cy4/a2nd/y c0 0.14171f
+C833 vdd Hcla/pg0/xx/a_13_41# 0.21038f
+C834 Hcla/cy3/o/i2 Hcla/pg2/g 0.184f
+C835 Lcla/pg0/g Lcla/sm1/p 0.9264f
+C836 gnd Lcla/cy4/a3nd/a_37_21# 0
+C837 Hcla/cy1/a1nd/y Lc4 0.16485f
+C838 Lcla/cy4/o/i3 Lcla/sm1/p 0.01311f
+C839 Lcla/cy3/o/y Lcla/sm3/c 0.15801f
+C840 Hcla/cy4/a4nd/a_45_21# gnd 0
+C841 gnd Lcla/sm2/xx/a_13_41# 0.13453f
+C842 vdd Hcla/sm1/p 0.96635f
+C843 a1 Lcla/sm1/p 0.31991f
+C844 Lcla/sm2/p Lcla/cy4/a2nd/y 0.17765f
+C845 Hcla/cy3/a2nd/y Hcla/cy3/a2nd/a_37_21# 0
+C846 vdd Hcla/sm3/xx/a_13_41# 0.21038f
+C847 Lcla/cy2/o/i1 Lcla/sm0/p 0.32865f
+C848 s1 Lcla/ld1/y 0.18332f
+C849 s7 Hcla/sm3/xx/a_13_41# 0.15558f
+C850 gnd Lcla/cy4/o/i1 0.21903f
+C851 Hcla/cy3/a3nd/a_45_21# Hcla/cy3/a3nd/y 0.00169f
+C852 s0 c0 0.20577f
+C853 Lcla/cy4/o/a_37_59# Lcla/cy4/o/i2 0.00504f
+C854 Lcla/pg0/gnd/y Lcla/pg0/gnd/a_21_21# 0
+C855 Hcla/pg3/gnd/a_21_21# b7 0
+C856 Hcla/cy3/a2nd/y Hcla/cy3/o/i2 0.15842f
+C857 gnd Hcla/cy4/a1nd/y 0.13422f
+C858 Hcla/pg0/g Lc4 0.19871f
+C859 Hcla/pg1/g Hcla/pg3/g 0
+C860 Hcla/sm2/p Hcla/pg3/g 0.05086f
+C861 Lcla/pg1/g b1 0.00122f
+C862 Lcla/sm0/p Lcla/cy1/a1nd/y 0.0283f
+C863 Hcla/cy4/a4nd/a_69_21# Hcla/cy4/a4nd/y 0
+C864 Lcla/cy3/a1nd/y Lcla/pg1/g 0.02911f
+C865 Lcla/pg2/g Lcla/cy3/o/i3 0.25701f
+C866 Lcla/pg2/g Lcla/sm3/p 0.25496f
+C867 vdd Lcla/cy3/o/i3 0.28566f
+C868 vdd Lcla/sm3/p 0.89607f
+C869 Hcla/pg1/gnd/y a5 0.19108f
+C870 Lcla/sm0/p Lcla/sm1/p 0.73437f
+C871 gnd Hcla/cy3/o/i2 0.24862f
+C872 s2 Lcla/ld2/y 0.18332f
+C873 Lcla/cy3/o/i1 Lcla/cy3/a2nd/y 0.01473f
+C874 gnd Hcla/pg2/g 0.1709f
+C875 gnd s3 0.03242f
+C876 Lcla/cy3/a1nd/y c0 0.01392f
+C877 Hcla/pg3/g Hcla/sm3/p 0.51859f
+C878 vdd Lcla/cy4/o/a_13_59# 0
+C879 Hcla/sm2/p Hcla/sm0/p 0.33008f
+C880 Lcla/pg2/gnd/y Lcla/pg2/g 0.15761f
+C881 Hcla/pg1/g Hcla/sm0/p 0.03354f
+C882 Lcla/cy1/o/i1 Lcla/cy1/o/y 0.01141f
+C883 Lcla/cy3/o/a_13_69# Lcla/cy3/o/i3 0.00169f
+C884 Hcla/cy4/o/a_29_59# Hcla/pg3/g 0.00336f
+C885 vdd Lcla/pg2/gnd/y 0.39669f
+C886 Hcla/pg3/xx/a_13_41# b7 0.23336f
+C887 vdd Hcla/cy3/a1nd/y 0.45103f
+C888 gnd Hcla/sm1/c 0.23602f
+C889 Lcla/pg0/g Lcla/pg2/g 0.01528f
+C890 Hcla/cy4/a4nd/a_45_21# Hcla/sm1/p 0
+C891 Lcla/sm3/p Lcla/pg3/g 0.51859f
+C892 Lcla/cy4/a2nd/y Lcla/cy4/o/i2 0.15761f
+C893 vdd Lcla/pg0/g 0.80551f
+C894 Hcla/cy4/a2nd/y Lc4 0.14171f
+C895 Lcla/cy3/a1nd/y Lcla/sm2/p 0.19108f
+C896 Hcla/cy3/a2nd/y gnd 0.13876f
+C897 vdd Lcla/sm0/xx/a_13_41# 0.21038f
+C898 vdd Lcla/cy4/o/i3 0.37781f
+C899 vdd Lcla/cy4/o/i4 0.28961f
+C900 gnd Lcla/cy2/a2nd/a_29_21# 0
+C901 Hcla/cy3/o/i3 Hcla/cy3/o/a_21_69# 0.00169f
+C902 Hcla/cy4/o/a_37_59# Hcla/cy4/o/i2 0.00504f
+C903 Lcla/cy2/o/i1 Lcla/cy2/o/a_13_59# 0
+C904 Hcla/cy2/o/y Hcla/cy2/o/i1 0.00283f
+C905 Lcla/pg1/g Lcla/pg1/gnd/y 0.16994f
+C906 Lcla/cy4/a4nd/a_61_21# Lcla/cy4/a4nd/y 0
+C907 Lcla/sm3/p Lcla/cy4/a4nd/a_69_21# 0
+C908 Lcla/cy2/o/a_21_59# Lcla/cy2/o/y 0
+C909 Hcla/sm1/c Hcla/cy2/o/i2 0.01498f
+C910 vdd Hcla/cy2/a1nd/y 0.4493f
+C911 Hcla/cy4/o/i3 Lc4 0.01352f
+C912 Hcla/cy3/o/y Hcla/cy3/o/a_29_69# 0
+C913 Hcla/cy4/a1nd/y Hcla/sm1/p 0.02622f
+C914 vdd a1 0.19649f
+C915 Hcla/cy4/a2nd/y Hcla/cy4/o/i1 0.01433f
+C916 Hcla/sm0/p Hcla/sm3/p 0.07234f
+C917 gnd Lcla/pg0/xx/a_13_41# 0.13453f
+C918 Lcla/sm1/c c0 0.02108f
+C919 gnd Hcla/pg2/gnd/a_21_21# 0
+C920 Hcla/cy1/o/y Hcla/pg0/g 0.16131f
+C921 Lcla/sm2/c s2 0.20577f
+C922 Lcla/sm2/c Lcla/sm2/p 0.23417f
+C923 Lcla/cy4/o/y Lcla/cy4/o/i3 0.0364f
+C924 Lcla/cy4/o/y Lcla/cy4/o/i4 0.16882f
+C925 Lc4 0 8.52707f
+C926 Lcla/ld0/y 0 0.79129f
+C927 Lcla/ld1/y 0 0.80092f
+C928 Lcla/ld2/y 0 0.80092f
+C929 Lcla/ld3/y 0 0.80092f
+C930 Lcla/ldc4/y 0 0.80092f
+C931 s3 0 2.40878f
+C932 Lcla/sm3/xx/a_13_41# 0 0.70705f ; **FLOATING
+C933 s2 0 3.00529f
+C934 Lcla/sm2/xx/a_13_41# 0 0.70705f ; **FLOATING
+C935 s1 0 2.82623f
+C936 Lcla/sm1/xx/a_13_41# 0 0.70705f ; **FLOATING
+C937 s0 0 3.00459f
+C938 Lcla/sm0/xx/a_13_41# 0 0.70705f ; **FLOATING
+C939 Lcla/pg3/g 0 2.38992f
+C940 Lcla/pg3/gnd/y 0 1.91246f
+C941 b3 0 2.36839f
+C942 a3 0 2.71547f
+C943 Lcla/pg3/xx/a_13_41# 0 0.70705f ; **FLOATING
+C944 Lcla/pg2/g 0 4.17853f
+C945 Lcla/pg2/gnd/y 0 1.91246f
+C946 b2 0 2.36839f
+C947 a2 0 2.71547f
+C948 Lcla/pg2/xx/a_13_41# 0 0.70705f ; **FLOATING
+C949 Lcla/sm1/p 0 9.72437f
+C950 Lcla/pg1/gnd/y 0 1.91246f
+C951 b1 0 2.36839f
+C952 a1 0 2.65157f
+C953 Lcla/pg1/xx/a_13_41# 0 0.70705f ; **FLOATING
+C954 Lcla/sm0/p 0 5.5624f
+C955 Lcla/pg0/g 0 6.05235f
+C956 Lcla/pg0/gnd/y 0 1.91246f
+C957 b0 0 2.36839f
+C958 a0 0 2.71547f
+C959 vdd 0 0.32369p
+C960 Lcla/pg0/xx/a_13_41# 0 0.70705f ; **FLOATING
+C961 Lcla/sm3/c 0 3.68293f
+C962 Lcla/cy3/o/i2 0 2.16806f
+C963 Lcla/cy3/o/i1 0 0.82453f
+C964 Lcla/cy3/a1nd/y 0 1.68002f
+C965 Lcla/cy3/a2nd/y 0 1.93673f
+C966 Lcla/sm2/p 0 11.32143f
+C967 Lcla/cy3/o/i3 0 3.87174f
+C968 Lcla/cy3/a3nd/y 0 2.16331f
+C969 Lcla/cy3/o/y 0 1.98507f
+C970 Lcla/cy4/o/i2 0 1.3042f
+C971 Lcla/cy4/o/i1 0 1.12159f
+C972 Lcla/sm3/p 0 8.99356f
+C973 Lcla/cy4/o/i4 0 2.76516f
+C974 Lcla/cy4/a2nd/y 0 2.01368f
+C975 Lcla/cy4/a1nd/y 0 1.91117f
+C976 Lcla/cy4/o/y 0 2.23065f
+C977 Lcla/cy4/a3nd/y 0 1.84501f
+C978 Lcla/cy4/o/i3 0 0.98222f
+C979 Lcla/cy4/a4nd/y 0 2.02176f
+C980 Lcla/sm2/c 0 3.47829f
+C981 Lcla/pg1/g 0 4.0417f
+C982 Lcla/cy2/a1nd/y 0 1.88101f
+C983 Lcla/cy2/o/i1 0 2.73277f
+C984 Lcla/cy2/o/y 0 2.13124f
+C985 Lcla/cy2/o/i2 0 2.05107f
+C986 Lcla/cy2/a2nd/y 0 1.74945f
+C987 gnd 0 81.9779f
+C988 Lcla/sm1/c 0 2.79832f
+C989 c0 0 7.69563f
+C990 Lcla/cy1/o/y 0 1.97582f
+C991 Lcla/cy1/o/i1 0 2.04919f
+C992 Lcla/cy1/a1nd/y 0 2.12663f
+C993 Hcla/ld0/y 0 0.79129f
+C994 Hcla/ld1/y 0 0.80092f
+C995 Hcla/ld2/y 0 0.80092f
+C996 Hcla/ld3/y 0 0.80092f
+C997 Hcla/ldc4/y 0 0.80092f
+C998 s7 0 2.21148f
+C999 Hcla/sm3/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1000 s6 0 2.89428f
+C1001 Hcla/sm2/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1002 s5 0 2.8297f
+C1003 Hcla/sm1/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1004 s4 0 3.00459f
+C1005 Hcla/sm0/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1006 Hcla/pg3/g 0 2.38992f
+C1007 Hcla/pg3/gnd/y 0 1.91246f
+C1008 b7 0 2.36839f
+C1009 a7 0 2.71774f
+C1010 Hcla/pg3/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1011 Hcla/pg2/g 0 4.17853f
+C1012 Hcla/pg2/gnd/y 0 1.91246f
+C1013 b6 0 2.36839f
+C1014 a6 0 2.71774f
+C1015 Hcla/pg2/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1016 Hcla/sm1/p 0 9.72437f
+C1017 Hcla/pg1/gnd/y 0 1.91246f
+C1018 b5 0 2.36839f
+C1019 a5 0 2.68642f
+C1020 Hcla/pg1/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1021 Hcla/sm0/p 0 5.5624f
+C1022 Hcla/pg0/g 0 6.05235f
+C1023 Hcla/pg0/gnd/y 0 1.91246f
+C1024 b4 0 2.36839f
+C1025 a4 0 2.71774f
+C1026 Hcla/pg0/xx/a_13_41# 0 0.70705f ; **FLOATING
+C1027 Hcla/sm3/c 0 3.68293f
+C1028 Hcla/cy3/o/i2 0 2.16806f
+C1029 Hcla/cy3/o/i1 0 0.82453f
+C1030 Hcla/cy3/a1nd/y 0 1.68002f
+C1031 Hcla/cy3/a2nd/y 0 1.93673f
+C1032 Hcla/sm2/p 0 11.32143f
+C1033 Hcla/cy3/o/i3 0 3.87174f
+C1034 Hcla/cy3/a3nd/y 0 2.16331f
+C1035 Hcla/cy3/o/y 0 1.98507f
+C1036 Hcla/cy4/o/i2 0 1.3042f
+C1037 Hcla/cy4/o/i1 0 1.12159f
+C1038 Hcla/sm3/p 0 8.99356f
+C1039 Hc4 0 3.08141f
+C1040 Hcla/cy4/o/i4 0 2.76516f
+C1041 Hcla/cy4/a2nd/y 0 2.01368f
+C1042 Hcla/cy4/a1nd/y 0 1.91117f
+C1043 Hcla/cy4/o/y 0 2.23065f
+C1044 Hcla/cy4/a3nd/y 0 1.84501f
+C1045 Hcla/cy4/o/i3 0 0.98222f
+C1046 Hcla/cy4/a4nd/y 0 2.02176f
+C1047 Hcla/sm2/c 0 3.47829f
+C1048 Hcla/pg1/g 0 4.0417f
+C1049 Hcla/cy2/a1nd/y 0 1.88101f
+C1050 Hcla/cy2/o/i1 0 2.73277f
+C1051 Hcla/cy2/o/y 0 2.13124f
+C1052 Hcla/cy2/o/i2 0 2.05107f
+C1053 Hcla/cy2/a2nd/y 0 1.74945f
+C1054 Hcla/sm1/c 0 2.79832f
+C1055 Hcla/cy1/o/y 0 1.97582f
+C1056 Hcla/cy1/o/i1 0 2.04919f
+C1057 Hcla/cy1/a1nd/y 0 2.12663f

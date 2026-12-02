@@ -1,0 +1,33 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.2-inverter-ratio
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                          1.8
+c                                  1.04494e-08
+d                                          1.8
+e                                  1.62307e-08
+f                                          1.8
+vin#branch                                   0
+vdd#branch                        -1.75001e-09
+
+ Reference value :  8.02500e-10
+ Reference value :  1.56250e-09
+ Reference value :  2.32650e-09
+ Reference value :  3.21350e-09
+No. of Data Rows : 4032
+tpf                 =  1.21896e-10 targ=  4.26610e-10 trig=  3.04714e-10
+tpr                 =  1.08150e-10 targ=  1.46257e-09 trig=  1.35442e-09
+Note: Simulation executed from .control section 

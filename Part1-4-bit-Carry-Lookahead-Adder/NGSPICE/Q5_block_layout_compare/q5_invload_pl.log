@@ -1,0 +1,34 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.5-invload-pl
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+a_s                                          0
+a_m                                        1.8
+a                                  6.90532e-09
+y                                          1.8
+l0                                 7.11608e-09
+l1                                 7.11608e-09
+l2                                 7.11608e-09
+l3                                 7.11608e-09
+va#branch                                    0
+vdds#branch                       -2.29785e-11
+vdd#branch                          -5.599e-11
+
+ Reference value :  1.17150e-09
+No. of Data Rows : 2520
+tphl                =  7.04544e-11 targ=  6.64489e-10 trig=  5.94035e-10
+tplh                =  8.08130e-11 targ=  1.68134e-09 trig=  1.60053e-09
+Note: Simulation executed from .control section 

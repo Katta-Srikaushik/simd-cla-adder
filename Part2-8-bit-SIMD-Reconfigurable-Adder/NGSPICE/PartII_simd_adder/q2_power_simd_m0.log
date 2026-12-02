@@ -1,0 +1,410 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q2.4b-power-simd_m0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd_dut                                    1.8
+vdds                                       1.8
+ck_s                                         0
+ck_m                                       1.8
+ckin                               6.90532e-09
+ia0_s                                      1.8
+ia0_m                              7.89909e-09
+ia0                                        1.8
+ia1_s                                      1.8
+ia1_m                              7.89909e-09
+ia1                                        1.8
+ia2_s                                      1.8
+ia2_m                              7.89909e-09
+ia2                                        1.8
+ia3_s                                        0
+ia3_m                                      1.8
+ia3                                7.89909e-09
+ia4_s                                        0
+ia4_m                                      1.8
+ia4                                7.89909e-09
+ia5_s                                      1.8
+ia5_m                              7.89909e-09
+ia5                                        1.8
+ia6_s                                      1.8
+ia6_m                              7.89909e-09
+ia6                                        1.8
+ia7_s                                      1.8
+ia7_m                              7.89909e-09
+ia7                                        1.8
+ib0_s                                        0
+ib0_m                                      1.8
+ib0                                7.89909e-09
+ib1_s                                      1.8
+ib1_m                              7.89909e-09
+ib1                                        1.8
+ib2_s                                      1.8
+ib2_m                              7.89909e-09
+ib2                                        1.8
+ib3_s                                      1.8
+ib3_m                              7.89909e-09
+ib3                                        1.8
+ib4_s                                        0
+ib4_m                                      1.8
+ib4                                7.89909e-09
+ib5_s                                      1.8
+ib5_m                              7.89909e-09
+ib5                                        1.8
+ib6_s                                      1.8
+ib6_m                              7.89909e-09
+ib6                                        1.8
+ib7_s                                      1.8
+ib7_m                              7.89909e-09
+ib7                                        1.8
+ic0_s                                      1.8
+ic0_m                              7.89909e-09
+ic0                                        1.8
+imode_s                                      0
+imode_m                                    1.8
+imode                              7.89909e-09
+xdut.lfa3/qb                            1.2713
+xdut.clk                           9.30343e-09
+xdut.lfa3/q                         0.00343527
+xdut.foc8/qb                            1.2713
+xdut.hc4                                   1.8
+qc8                                 0.00343534
+xdut.hfo0/qb                            1.2713
+xdut.s4                                    1.8
+qs4                                 0.00343534
+xdut.modeb                              1.2713
+xdut.mode                           0.00343527
+xdut.hfo1/qb                            1.2713
+xdut.s5                                    1.8
+qs5                                 0.00343534
+xdut.hcla/cy1/o/i1                 8.64117e-09
+xdut.hcla/cy1/o/y                  1.04752e-08
+xdut.hcla/pg0/g                            1.8
+xdut.hcla/cy1/a1nd/y                       1.8
+xdut.hcla/sm1/c                            1.8
+xdut.hcla/sm0/p                     5.7149e-05
+xdut.cin1                                  1.8
+xdut.hcla/cy2/o/i2                 8.64117e-09
+xdut.hcla/cy2/a2nd/y                       1.8
+xdut.hcla/cy2/o/i1                 8.64117e-09
+xdut.hcla/cy2/o/y                  1.37499e-08
+xdut.hcla/pg1/g                            1.8
+xdut.hcla/sm1/p                     5.7142e-05
+xdut.hcla/cy2/a1nd/y                       1.8
+xdut.hcla/sm2/c                            1.8
+xdut.hcla/cy4/o/i4                 8.64117e-09
+xdut.hcla/cy4/a4nd/y                       1.8
+xdut.hcla/cy4/o/y                   2.0237e-08
+xdut.hcla/cy4/o/i1                 8.64117e-09
+xdut.hcla/cy4/o/i2                 8.64117e-09
+xdut.hcla/pg3/g                            1.8
+xdut.hcla/cy4/o/i3                 8.64117e-09
+xdut.hcla/cy4/a2nd/y                       1.8
+xdut.hcla/sm2/p                    5.71533e-05
+xdut.hcla/sm3/p                     5.7142e-05
+xdut.hcla/cy4/a3nd/y                       1.8
+xdut.hcla/cy4/a1nd/y                       1.8
+xdut.hcla/pg2/g                            1.8
+xdut.hcla/cy3/o/i2                 8.64117e-09
+xdut.hcla/cy3/a2nd/y                       1.8
+xdut.hcla/cy3/o/i1                 8.64117e-09
+xdut.hcla/cy3/o/y                   1.7007e-08
+xdut.hcla/cy3/o/i3                 8.64117e-09
+xdut.hcla/cy3/a3nd/y                       1.8
+xdut.hcla/cy3/a1nd/y                       1.8
+xdut.hcla/sm3/c                            1.8
+xdut.hfb0/q                            1.44787
+xdut.hfa0/q                            1.44787
+xdut.hcla/pg0/gnd/y                0.000228389
+xdut.hfb1/q                            1.44788
+xdut.hfa1/q                            1.44788
+xdut.hcla/pg1/gnd/y                0.000228361
+xdut.hfb2/q                            1.44787
+xdut.hfa2/q                            1.44787
+xdut.hcla/pg2/gnd/y                0.000228406
+xdut.hfb3/q                            1.44787
+xdut.hfa3/q                            1.44788
+xdut.hcla/pg3/gnd/y                0.000228384
+xdut.s6                                    1.8
+xdut.hcla/ld0/y                    7.52398e-09
+xdut.s7                                    1.8
+xdut.hcla/ld1/y                    7.52398e-09
+xdut.hcla/ld3/y                    7.52398e-09
+xdut.hcla/ld2/y                    7.52398e-09
+xdut.hcla/ldc4/y                   7.52397e-09
+xdut.hfo2/qb                          0.782889
+qs6                                    1.44787
+xdut.hfo3/qb                          0.782889
+qs7                                    1.44787
+xdut.hfb0/qb                          0.782889
+xdut.lfo0/qb                          0.782889
+xdut.s0                                 1.7641
+qs0                                    1.44787
+xdut.hfb1/qb                          0.782888
+xdut.hfa0/qb                          0.782889
+xdut.lfo1/qb                          0.782889
+xdut.s1                            8.59228e-08
+qs1                                    1.44787
+xdut.hfb2/qb                          0.782889
+xdut.hfa1/qb                          0.782888
+xdut.lfo2/qb                          0.782889
+xdut.s2                                    1.8
+qs2                                    1.44787
+xdut.hfb3/qb                          0.782889
+xdut.hfa2/qb                          0.782889
+xdut.lcla/cy1/o/i1                 8.64117e-09
+xdut.lcla/cy1/o/y                  1.04877e-08
+xdut.lcla/pg0/g                            1.8
+xdut.lcla/cy1/a1nd/y                       1.8
+xdut.lcla/sm1/c                            1.8
+xdut.lcla/sm0/p                     8.1356e-08
+xdut.c0                                 1.7641
+xdut.lcla/cy2/o/i2                 8.64117e-09
+xdut.lcla/cy2/a2nd/y                       1.8
+xdut.lcla/cy2/o/i1                         1.8
+xdut.lcla/cy2/o/y                  1.04877e-08
+xdut.lcla/pg1/g                    8.64127e-09
+xdut.lcla/sm1/p                         1.7641
+xdut.lcla/cy2/a1nd/y               5.44131e-08
+xdut.lcla/sm2/c                            1.8
+xdut.lcla/cy4/o/i4                 8.64117e-09
+xdut.lcla/cy4/a4nd/y                       1.8
+xdut.lcla/cy4/o/y                  1.70448e-08
+xdut.lcla/cy4/o/i1                         1.8
+xdut.lcla/cy4/o/i2                 8.64117e-09
+xdut.lcla/pg3/g                    8.64117e-09
+xdut.lcla/cy4/o/i3                 8.64117e-09
+xdut.lcla/cy4/a2nd/y                       1.8
+xdut.lcla/sm2/p                    8.52846e-08
+xdut.lcla/sm3/p                         1.7641
+xdut.lcla/cy4/a3nd/y                       1.8
+xdut.lcla/cy4/a1nd/y               5.44131e-08
+xdut.lc4                                   1.8
+xdut.lcla/pg2/g                            1.8
+xdut.lcla/cy3/o/i2                 8.64117e-09
+xdut.lcla/cy3/a2nd/y                       1.8
+xdut.lcla/cy3/o/i1                 8.64117e-09
+xdut.lcla/cy3/o/y                  1.70447e-08
+xdut.lcla/cy3/o/i3                 8.64117e-09
+xdut.lcla/cy3/a3nd/y                       1.8
+xdut.lcla/cy3/a1nd/y                       1.8
+xdut.lcla/sm3/c                            1.8
+xdut.lfb0/q                             1.7641
+xdut.lfa0/q                             1.7641
+xdut.lcla/pg0/gnd/y                7.45371e-08
+xdut.lfb1/q                             1.7641
+xdut.lfa1/q                           0.117116
+xdut.lcla/pg1/gnd/y                        1.8
+xdut.lfb2/q                             1.7641
+xdut.lfa2/q                             1.7641
+xdut.lcla/pg2/gnd/y                7.45365e-08
+xdut.lfb3/q                             1.7641
+xdut.lcla/pg3/gnd/y                        1.8
+xdut.lcla/ld0/y                    1.76818e-08
+xdut.s3                            8.59228e-08
+xdut.lcla/ld1/y                            1.8
+xdut.lcla/ld3/y                            1.8
+xdut.lcla/ld2/y                    7.52398e-09
+xdut.lcla/ldc4/y                   7.52397e-09
+xdut.lfo3/qb                          0.782889
+qs3                                    1.44787
+xdut.hfa3/qb                          0.782888
+xdut.gate/gnd/y                     0.00458065
+xdut.foc4/qb                          0.589965
+qc4                                     1.7641
+xdut.lfb0/qb                          0.589966
+xdut.fc/qb                            0.589965
+xdut.lfb1/qb                          0.589965
+xdut.lfa0/qb                          0.589965
+xdut.lfb2/qb                          0.589965
+xdut.lfb3/qb                          0.589965
+xdut.lfa2/qb                          0.589965
+xdut.lfa1/qb                          0.943489
+vimode#branch                                0
+vic0#branch                                  0
+vib7#branch                                  0
+vib6#branch                                  0
+vib5#branch                                  0
+vib4#branch                                  0
+vib3#branch                                  0
+vib2#branch                                  0
+vib1#branch                                  0
+vib0#branch                                  0
+via7#branch                                  0
+via6#branch                                  0
+via5#branch                                  0
+via4#branch                                  0
+via3#branch                                  0
+via2#branch                                  0
+via1#branch                                  0
+via0#branch                                  0
+vck#branch                                   0
+vdds#branch                       -3.59206e-10
+vdd#branch                          -0.0011339
+
+ Reference value :  9.65600e-11
+ Reference value :  3.30200e-10
+ Reference value :  5.83000e-10
+ Reference value :  8.17000e-10
+ Reference value :  1.07500e-09
+ Reference value :  1.32500e-09
+ Reference value :  1.56700e-09
+ Reference value :  1.82500e-09
+ Reference value :  2.05500e-09
+ Reference value :  2.31300e-09
+ Reference value :  2.55300e-09
+ Reference value :  2.79700e-09
+ Reference value :  3.02700e-09
+ Reference value :  3.28500e-09
+ Reference value :  3.51100e-09
+ Reference value :  3.77100e-09
+ Reference value :  4.00300e-09
+ Reference value :  4.24500e-09
+ Reference value :  4.48700e-09
+ Reference value :  4.74100e-09
+ Reference value :  4.96900e-09
+ Reference value :  5.22700e-09
+ Reference value :  5.46500e-09
+ Reference value :  5.71500e-09
+ Reference value :  5.96300e-09
+ Reference value :  6.20900e-09
+ Reference value :  6.44900e-09
+ Reference value :  6.69700e-09
+ Reference value :  6.92700e-09
+ Reference value :  7.17300e-09
+ Reference value :  7.41460e-09
+ Reference value :  7.66100e-09
+ Reference value :  7.91300e-09
+ Reference value :  8.13700e-09
+ Reference value :  8.39600e-09
+ Reference value :  8.63700e-09
+ Reference value :  8.88500e-09
+ Reference value :  9.12900e-09
+ Reference value :  9.38300e-09
+ Reference value :  9.61100e-09
+ Reference value :  9.87100e-09
+ Reference value :  1.01030e-08
+ Reference value :  1.03630e-08
+ Reference value :  1.06050e-08
+ Reference value :  1.08570e-08
+ Reference value :  1.10830e-08
+ Reference value :  1.13410e-08
+ Reference value :  1.15730e-08
+ Reference value :  1.18310e-08
+ Reference value :  1.20630e-08
+ Reference value :  1.23170e-08
+ Reference value :  1.25590e-08
+ Reference value :  1.28150e-08
+ Reference value :  1.30530e-08
+ Reference value :  1.33110e-08
+ Reference value :  1.35490e-08
+ Reference value :  1.38010e-08
+ Reference value :  1.40510e-08
+ Reference value :  1.42910e-08
+ Reference value :  1.45370e-08
+ Reference value :  1.47970e-08
+ Reference value :  1.50290e-08
+ Reference value :  1.52830e-08
+ Reference value :  1.55250e-08
+ Reference value :  1.57630e-08
+ Reference value :  1.60150e-08
+ Reference value :  1.62550e-08
+ Reference value :  1.65070e-08
+ Reference value :  1.67510e-08
+ Reference value :  1.69910e-08
+ Reference value :  1.72310e-08
+ Reference value :  1.74850e-08
+ Reference value :  1.77050e-08
+ Reference value :  1.79630e-08
+ Reference value :  1.81950e-08
+ Reference value :  1.84530e-08
+ Reference value :  1.86950e-08
+ Reference value :  1.89470e-08
+ Reference value :  1.91830e-08
+ Reference value :  1.94290e-08
+ Reference value :  1.96510e-08
+ Reference value :  1.99050e-08
+ Reference value :  2.01450e-08
+ Reference value :  2.03910e-08
+ Reference value :  2.06350e-08
+ Reference value :  2.08950e-08
+ Reference value :  2.11170e-08
+ Reference value :  2.13650e-08
+ Reference value :  2.16070e-08
+ Reference value :  2.18490e-08
+ Reference value :  2.20990e-08
+ Reference value :  2.23370e-08
+ Reference value :  2.25910e-08
+ Reference value :  2.28390e-08
+ Reference value :  2.30770e-08
+ Reference value :  2.33230e-08
+ Reference value :  2.35650e-08
+ Reference value :  2.37910e-08
+ Reference value :  2.40490e-08
+ Reference value :  2.42790e-08
+ Reference value :  2.45390e-08
+ Reference value :  2.47810e-08
+ Reference value :  2.50350e-08
+ Reference value :  2.52790e-08
+ Reference value :  2.55350e-08
+ Reference value :  2.57770e-08
+ Reference value :  2.60350e-08
+ Reference value :  2.62750e-08
+ Reference value :  2.65350e-08
+ Reference value :  2.67750e-08
+ Reference value :  2.70270e-08
+ Reference value :  2.72710e-08
+ Reference value :  2.75290e-08
+ Reference value :  2.77750e-08
+ Reference value :  2.80370e-08
+ Reference value :  2.82850e-08
+ Reference value :  2.85450e-08
+ Reference value :  2.87870e-08
+ Reference value :  2.90430e-08
+ Reference value :  2.92930e-08
+ Reference value :  2.95530e-08
+ Reference value :  2.98010e-08
+ Reference value :  3.00650e-08
+ Reference value :  3.03110e-08
+ Reference value :  3.05630e-08
+No. of Data Rows : 15518
+iavg                =  -1.28965e-03 from=  6.37200e-09 to=  2.86362e-08
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

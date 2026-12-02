@@ -1,0 +1,35 @@
+magic
+tech scmos
+timestamp 1795095928
+<< checkpaint >>
+rect -60 198 130 210
+rect -67 190 135 198
+rect -70 -67 135 190
+rect -70 -70 130 -67
+rect -60 -80 130 -70
+<< metal1 >>
+rect -3 117 3 123
+rect -3 -3 3 3
+<< metal3 >>
+rect 7 119 13 143
+rect 47 119 53 143
+rect 57 119 63 143
+rect 7 -13 13 10
+rect 47 -13 53 10
+rect 57 -13 63 10
+use xorptl  xx
+timestamp 1795094960
+transform 1 0 0 0 1 0
+box 0 0 68 131
+<< labels >>
+rlabel metal3 47 137 53 143 0 p
+port 1 nsew
+rlabel metal3 7 137 13 143 0 c
+port 2 nsew
+rlabel metal3 57 137 63 143 0 s
+port 3 nsew
+rlabel metal1 -3 -3 3 3 0 gnd
+port 4 nsew
+rlabel metal1 -3 117 3 123 0 vdd
+port 5 nsew
+<< end >>

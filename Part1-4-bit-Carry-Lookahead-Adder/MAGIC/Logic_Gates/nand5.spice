@@ -1,0 +1,65 @@
+* NGSPICE file created from nand5.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt nand5 gnd vdd i0 i1 i2 i3 i4 y
+M1000 vdd i3 y vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1001 a_61_21# i2 a_53_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1002 a_45_21# i4 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1003 y i4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1004 a_69_21# i1 a_61_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1005 a_53_21# i3 a_45_21# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1006 vdd i1 y vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1007 y i0 a_69_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1008 y i2 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1009 y i0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+C0 gnd a_45_21# 0
+C1 i1 i0 0.32852f
+C2 i2 i4 0.04642f
+C3 i3 i2 0.11862f
+C4 a_53_21# i2 0
+C5 gnd y 0.04585f
+C6 i4 i0 0.0154f
+C7 i1 i4 0.01511f
+C8 i3 i0 0.01483f
+C9 y vdd 0.72037f
+C10 i1 a_69_21# 0
+C11 i1 i3 0.12809f
+C12 y a_61_21# 0
+C13 gnd i2 0
+C14 i2 a_45_21# 0.00168f
+C15 i3 i4 0.16685f
+C16 i2 vdd 0.02478f
+C17 a_69_21# i3 0.00169f
+C18 gnd i0 0
+C19 i3 a_53_21# 0
+C20 i1 gnd 0
+C21 vdd i0 0.10187f
+C22 y i2 0.14269f
+C23 i1 vdd 0.02993f
+C24 gnd i4 0.00181f
+C25 y i0 0.02551f
+C26 gnd i3 0.00485f
+C27 i1 y 0.03107f
+C28 vdd i4 0.0231f
+C29 i3 a_45_21# 0
+C30 i3 vdd 0.02979f
+C31 a_61_21# i3 0
+C32 y i4 0.0205f
+C33 i2 i0 0.01499f
+C34 y a_69_21# 0
+C35 i1 i2 0.18317f
+C36 y i3 0.13465f
+C37 y a_53_21# 0
+.ends
+

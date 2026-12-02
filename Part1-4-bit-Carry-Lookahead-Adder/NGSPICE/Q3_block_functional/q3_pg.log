@@ -1,0 +1,38 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.3-pg
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+a0_s                                         0
+a0_m                                       1.8
+a0                                  8.0419e-09
+b0_s                                         0
+b0_m                                       1.8
+b0                                 1.48726e-08
+xpg0.gan                                   1.8
+xpg0.gnd_n0_0                        0.0417675
+g0                                 8.64117e-09
+xpg0.xx_ab                                 1.8
+p0                                  3.0485e-08
+vb0#branch                                   0
+va0#branch                                   0
+vdds#branch                       -4.75749e-11
+vdd#branch                        -3.84259e-11
+
+ Reference value :  4.16300e-09
+No. of Data Rows : 2532
+
+The file "q3_pg.ps" may be printed on a postscript printer.
+Note: Simulation executed from .control section 

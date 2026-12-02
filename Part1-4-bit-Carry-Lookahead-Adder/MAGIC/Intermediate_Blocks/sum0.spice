@@ -1,0 +1,34 @@
+* NGSPICE file created from sum0.ext - technology: scmos
+
+M1000 c xx/a_13_41# s Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1001 xx/a_13_41# p gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1002 p c s vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1003 s c xx/a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1004 s p c vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1005 xx/a_13_41# p vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+C0 vdd s 0.13519f
+C1 gnd p 0.00739f
+C2 c gnd 0.0709f
+C3 gnd xx/a_13_41# 0.13453f
+C4 gnd s 0.00623f
+C5 c p 0.21849f
+C6 xx/a_13_41# p 0.1738f
+C7 c xx/a_13_41# 0.23336f
+C8 vdd p 0.09151f
+C9 c vdd 0.11791f
+C10 s p 0.31951f
+C11 c s 0.20577f
+C12 vdd xx/a_13_41# 0.21038f
+C13 xx/a_13_41# s 0.15558f
+C14 s 0 0.86342f
+C15 p 0 0.84499f
+C16 c 0 1.00068f
+C17 gnd 0 0.41062f
+C18 vdd 0 4.17142f
+C19 xx/a_13_41# 0 0.70705f ; **FLOATING

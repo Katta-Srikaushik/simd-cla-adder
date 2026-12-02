@@ -1,0 +1,5 @@
+EXHAUSTIVE: 512 vectors x 2 models, 0 errors
+VCD info: dumpfile tb/tb_cla4.vcd opened for output.
+REGISTERED: 17 vectors checked, 0 errors
+RESULT PASS
+tb/tb_cla4.v:57: $finish called at 700000 (1ps)

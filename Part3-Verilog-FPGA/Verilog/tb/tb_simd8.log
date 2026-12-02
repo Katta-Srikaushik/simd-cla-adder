@@ -1,0 +1,5 @@
+EXHAUSTIVE: 262144 vectors, 0 errors
+VCD info: dumpfile tb/tb_simd8.vcd opened for output.
+TOTAL: 262162 checks, 0 errors
+RESULT PASS
+tb/tb_simd8.v:66: $finish called at 262324000 (1ps)

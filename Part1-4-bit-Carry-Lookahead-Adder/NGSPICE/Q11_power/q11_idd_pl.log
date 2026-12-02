@@ -1,0 +1,206 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.11-supply-current-pl
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd_dut                                    1.8
+vdds                                       1.8
+ck_s                                         0
+ck_m                                       1.8
+ckin                               6.90532e-09
+ia0_s                                      1.8
+ia0_m                              7.89909e-09
+ia0                                        1.8
+ia1_s                                      1.8
+ia1_m                              7.89909e-09
+ia1                                        1.8
+ia2_s                                      1.8
+ia2_m                              7.89909e-09
+ia2                                        1.8
+ia3_s                                      1.8
+ia3_m                              7.89909e-09
+ia3                                        1.8
+ib0_s                                        0
+ib0_m                                      1.8
+ib0                                7.89909e-09
+ib1_s                                        0
+ib1_m                                      1.8
+ib1                                7.89909e-09
+ib2_s                                        0
+ib2_m                                      1.8
+ib2                                7.89909e-09
+ib3_s                                        0
+ib3_m                                      1.8
+ib3                                7.89909e-09
+ic0_s                                        0
+ic0_m                                      1.8
+ic0                                7.89909e-09
+xdut.fb0/qb                             1.2713
+xdut.clk                           9.30343e-09
+xdut.fb0/q                          0.00343529
+xdut.fb1/qb                             1.2713
+xdut.fb1/q                          0.00343529
+xdut.fa0/qb                             1.2713
+xdut.fa0/q                          0.00343535
+xdut.fb2/qb                             1.2713
+xdut.fb2/q                          0.00343529
+xdut.fa1/qb                             1.2713
+xdut.fa1/q                          0.00343535
+xdut.fb3/qb                             1.2713
+xdut.fb3/q                          0.00343529
+xdut.fa2/qb                             1.2713
+xdut.fa2/q                          0.00343535
+xdut.fa3/qb                             1.2713
+xdut.fa3/q                          0.00343535
+xdut.corecla/cy1/o/i1              8.64117e-09
+xdut.corecla/cy1/o/y                       1.8
+xdut.corecla/pg0/g                 8.64117e-09
+xdut.corecla/cy1/a1nd/y                    1.8
+xdut.corecla/sm1/c                 2.65859e-08
+xdut.corecla/sm0/p                   0.0034353
+xdut.c0                               0.117114
+xdut.corecla/cy2/o/i2              8.64117e-09
+xdut.corecla/cy2/a2nd/y                    1.8
+xdut.corecla/cy2/o/i1              8.64117e-09
+xdut.corecla/cy2/o/y                       1.8
+xdut.corecla/pg1/g                 8.64117e-09
+xdut.corecla/sm1/p                   0.0034353
+xdut.corecla/cy2/a1nd/y                    1.8
+xdut.corecla/sm2/c                  2.6586e-08
+xdut.corecla/cy4/o/i4              8.64117e-09
+xdut.corecla/cy4/a4nd/y                    1.8
+xdut.corecla/cy4/o/y                       1.8
+xdut.corecla/cy4/o/i1              8.64117e-09
+xdut.corecla/cy4/o/i2              8.64117e-09
+xdut.corecla/pg3/g                 8.64117e-09
+xdut.corecla/cy4/o/i3              8.64117e-09
+xdut.corecla/cy4/a2nd/y                    1.8
+xdut.corecla/sm2/p                   0.0034353
+xdut.corecla/sm3/p                   0.0034353
+xdut.corecla/cy4/a3nd/y                    1.8
+xdut.corecla/cy4/a1nd/y                    1.8
+xdut.c4                            8.64129e-09
+xdut.corecla/pg2/g                 8.64117e-09
+xdut.corecla/cy3/o/i2              8.64117e-09
+xdut.corecla/cy3/a2nd/y                    1.8
+xdut.corecla/cy3/o/i1              8.64117e-09
+xdut.corecla/cy3/o/y                       1.8
+xdut.corecla/cy3/o/i3              8.64117e-09
+xdut.corecla/cy3/a3nd/y                    1.8
+xdut.corecla/cy3/a1nd/y                    1.8
+xdut.corecla/sm3/c                  2.6586e-08
+xdut.corecla/pg0/gnd/y                     1.8
+xdut.corecla/pg1/gnd/y                     1.8
+xdut.corecla/pg2/gnd/y                     1.8
+xdut.corecla/pg3/gnd/y                     1.8
+xdut.s0                               0.117114
+xdut.s1                            4.22111e-08
+xdut.s2                            4.22111e-08
+xdut.corecla/ld0/y                         1.8
+xdut.s3                            4.22112e-08
+xdut.corecla/ld1/y                         1.8
+xdut.corecla/ld3/y                         1.8
+xdut.corecla/ld2/y                         1.8
+xdut.corecla/ldc4/y                        1.8
+xdut.fo0/qb                           0.589966
+qs0                                     1.7641
+xdut.fo1/qb                           0.589966
+qs1                                     1.7641
+xdut.fo2/qb                           0.589966
+qs2                                     1.7641
+xdut.fo3/qb                           0.589966
+qs3                                     1.7641
+xdut.foc4/qb                          0.589966
+qc4                                     1.7641
+xdut.fc/qb                            0.943491
+vic0#branch                                  0
+vib3#branch                                  0
+vib2#branch                                  0
+vib1#branch                                  0
+vib0#branch                                  0
+via3#branch                                  0
+via2#branch                                  0
+via1#branch                                  0
+via0#branch                                  0
+vck#branch                                   0
+vdds#branch                       -1.89762e-10
+vdd#branch                        -0.000152881
+
+ Reference value :  3.37000e-10
+ Reference value :  8.43000e-10
+ Reference value :  1.38550e-09
+ Reference value :  1.90600e-09
+ Reference value :  2.43450e-09
+ Reference value :  2.96100e-09
+ Reference value :  3.31500e-09
+ Reference value :  3.82750e-09
+ Reference value :  4.34200e-09
+ Reference value :  4.85850e-09
+ Reference value :  5.37100e-09
+ Reference value :  5.67100e-09
+ Reference value :  5.95550e-09
+ Reference value :  6.24950e-09
+ Reference value :  6.54150e-09
+ Reference value :  6.83800e-09
+ Reference value :  7.11400e-09
+ Reference value :  7.41250e-09
+ Reference value :  7.71050e-09
+ Reference value :  7.98900e-09
+ Reference value :  8.29100e-09
+ Reference value :  8.67350e-09
+ Reference value :  9.19800e-09
+ Reference value :  9.72750e-09
+ Reference value :  1.02545e-08
+ Reference value :  1.07770e-08
+ Reference value :  1.13015e-08
+ Reference value :  1.18140e-08
+ Reference value :  1.23285e-08
+ Reference value :  1.28606e-08
+ Reference value :  1.33930e-08
+ Reference value :  1.39355e-08
+ Reference value :  1.44580e-08
+ Reference value :  1.49945e-08
+No. of Data Rows : 7814
+iavg                =  -1.09858e-03 from=  4.05900e-09 to=  1.40832e-08
+
+The file "q11_idd_pl.ps" may be printed on a postscript printer.
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.

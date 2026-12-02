@@ -1,0 +1,52 @@
+* NGSPICE file created from nor4.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt nor4 gnd vdd i0 i1 i2 i3 y
+M1000 a_29_69# i2 a_21_69# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+M1001 a_13_69# i0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1002 gnd i1 y Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1003 y i3 a_29_69# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1004 y i2 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1005 y i0 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1006 gnd i3 y Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1007 a_21_69# i1 a_13_69# vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.1944p ps=1.26u
+C0 i2 gnd 0.0108f
+C1 i1 y 0.00239f
+C2 i1 i0 0.14568f
+C3 i3 vdd 0.02463f
+C4 a_21_69# i3 0.00169f
+C5 i1 gnd 0.00725f
+C6 i3 y 0.017f
+C7 i3 i0 0.14094f
+C8 a_29_69# y 0
+C9 i1 i2 0.10674f
+C10 a_29_69# i0 0.00336f
+C11 i3 gnd 0.00303f
+C12 i1 a_13_69# 0
+C13 y vdd 0.07203f
+C14 i0 vdd 0.02684f
+C15 a_21_69# i0 0
+C16 i2 i3 0.1351f
+C17 a_29_69# i2 0
+C18 a_13_69# i3 0.00169f
+C19 y i0 0.01805f
+C20 i1 i3 0.11552f
+C21 i2 vdd 0.02291f
+C22 y gnd 0.43716f
+C23 gnd i0 0.00153f
+C24 a_13_69# vdd 0
+C25 i1 vdd 0.04626f
+C26 i1 a_21_69# 0
+C27 i2 y 0.13244f
+C28 i2 i0 0.11561f
+.ends
+

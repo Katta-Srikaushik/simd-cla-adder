@@ -1,0 +1,92 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.5-carry-pl
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+p0                                         1.8
+p1                                         1.8
+p2                                         1.8
+p3                                         1.8
+g1                                           0
+g2                                           0
+g3                                           0
+c0_s                                         0
+c0_m                                       1.8
+c0                                 7.11022e-09
+g0_s                                         0
+g0_m                                       1.8
+g0                                 6.90532e-09
+xcy1.o/i1                          8.64117e-09
+xcy1.o/y                                   1.8
+xcy1.a1nd/y                                1.8
+c1                                 8.64119e-09
+xcy2.o/i2                          8.64117e-09
+xcy2.a2nd/y                                1.8
+xcy2.o/i1                          8.64117e-09
+xcy2.o/y                                   1.8
+xcy2.a1nd/y                                1.8
+c2                                 8.64121e-09
+xcy3.o/i2                          8.64117e-09
+xcy3.a2nd/y                                1.8
+xcy3.o/i1                          8.64117e-09
+xcy3.o/y                                   1.8
+xcy3.o/i3                          8.64117e-09
+xcy3.a3nd/y                                1.8
+xcy3.a1nd/y                                1.8
+c3                                 8.64125e-09
+xcy4.o/i4                          8.64117e-09
+xcy4.a4nd/y                                1.8
+xcy4.o/y                                   1.8
+xcy4.o/i1                          8.64117e-09
+xcy4.o/i2                          8.64117e-09
+xcy4.o/i3                          8.64118e-09
+xcy4.a2nd/y                                1.8
+xcy4.a3nd/y                                1.8
+xcy4.a1nd/y                                1.8
+c4                                 8.64129e-09
+vg0#branch                                   0
+vc0#branch                                   0
+vg3#branch                                   0
+vg2#branch                                   0
+vg1#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdds#branch                       -4.75749e-11
+vdd#branch                        -3.59297e-10
+
+ Reference value :  1.13280e-10
+ Reference value :  3.51280e-10
+ Reference value :  5.79500e-10
+ Reference value :  8.19500e-10
+ Reference value :  1.05950e-09
+ Reference value :  1.30250e-09
+ Reference value :  1.53650e-09
+ Reference value :  1.77550e-09
+ Reference value :  2.01350e-09
+ Reference value :  2.23050e-09
+ Reference value :  2.44050e-09
+ Reference value :  2.65350e-09
+ Reference value :  2.89550e-09
+ Reference value :  3.11850e-09
+ Reference value :  3.47750e-09
+ Reference value :  3.83350e-09
+No. of Data Rows : 4026
+c0_c4_r             =  4.51059e-10 targ=  1.06102e-09 trig=  6.09962e-10
+c0_c4_f             =  5.21632e-10 targ=  2.13471e-09 trig=  1.61308e-09
+c0_c1_r             =  2.86006e-10 targ=  8.95968e-10 trig=  6.09962e-10
+g0_c4_r             =  4.15635e-10 targ=  3.02176e-09 trig=  2.60613e-09
+Note: Simulation executed from .control section 

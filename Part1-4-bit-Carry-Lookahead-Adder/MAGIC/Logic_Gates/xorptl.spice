@@ -1,0 +1,33 @@
+* NGSPICE file created from xorptl.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt xorptl gnd vdd a b y
+M1000 b a_13_41# y Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1001 a_13_41# a gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1002 a b y vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1003 y b a_13_41# Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=97.2f ps=0.9u
+M1004 y a b vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1005 a_13_41# a vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+C0 vdd a_13_41# 0.21038f
+C1 y a_13_41# 0.15558f
+C2 gnd a_13_41# 0.13453f
+C3 a b 0.21849f
+C4 vdd a 0.0838f
+C5 y a 0.26285f
+C6 gnd a 0.00139f
+C7 vdd b 0.10976f
+C8 y b 0.20577f
+C9 gnd b 0.064f
+C10 y vdd 0.12759f
+C11 a a_13_41# 0.1738f
+C12 y gnd 0
+C13 a_13_41# b 0.23336f
+.ends
+

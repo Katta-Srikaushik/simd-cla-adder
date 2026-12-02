@@ -1,0 +1,138 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.3-carry
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+g0_s                                         0
+g0_m                                       1.8
+g0                                 7.11022e-09
+p0_s                                       1.8
+p0_m                               7.89909e-09
+p0                                         1.8
+g1_s                                         0
+g1_m                                       1.8
+g1                                 7.11022e-09
+p1_s                                       1.8
+p1_m                               7.89909e-09
+p1                                         1.8
+g2_s                                         0
+g2_m                                       1.8
+g2                                 7.11022e-09
+p2_s                                       1.8
+p2_m                               7.89909e-09
+p2                                         1.8
+g3_s                                         0
+g3_m                                       1.8
+g3                                 7.11022e-09
+p3_s                                       1.8
+p3_m                               7.89909e-09
+p3                                         1.8
+c0_s                                       1.8
+c0_m                               7.89909e-09
+c0                                         1.8
+xcy1.a1an                          3.45647e-08
+xcy1.a1nd_n0_0                     1.72823e-08
+xcy1.ad1                                   1.8
+xcy1.on                            8.64117e-09
+xcy1.o_u0                                  1.8
+c1                                         1.8
+xcy2.a1an                                  1.8
+xcy2.a1nd_n0_0                         1.41557
+xcy2.ad1                           8.64117e-09
+xcy2.a2an                          7.77705e-08
+xcy2.a2nd_n0_0                      5.1847e-08
+xcy2.a2nd_n0_1                     2.59235e-08
+xcy2.ad2                                   1.8
+xcy2.on                            8.64116e-09
+xcy2.o_u0                                  1.8
+xcy2.o_u1                                  1.8
+c2                                         1.8
+xcy3.a1an                                  1.8
+xcy3.a1nd_n0_0                         1.41557
+xcy3.ad1                           8.64117e-09
+xcy3.a2an                                  1.8
+xcy3.a2nd_n0_0                         1.40884
+xcy3.a2nd_n0_1                         1.38846
+xcy3.ad2                           8.64117e-09
+xcy3.a3an                          1.38259e-07
+xcy3.a3nd_n0_0                     1.03694e-07
+xcy3.a3nd_n0_1                     6.91294e-08
+xcy3.a3nd_n0_2                     3.45647e-08
+xcy3.ad3                                   1.8
+xcy3.on                            8.64116e-09
+xcy3.o_u0                                  1.8
+xcy3.o_u1                                  1.8
+xcy3.o_u2                                  1.8
+c3                                         1.8
+xcy4.a1an                                  1.8
+xcy4.a1nd_n0_0                         1.41557
+xcy4.ad1                           8.64117e-09
+xcy4.a2an                                  1.8
+xcy4.a2nd_n0_0                         1.40884
+xcy4.a2nd_n0_1                         1.38846
+xcy4.ad2                           8.64117e-09
+xcy4.a3an                                  1.8
+xcy4.a3nd_n0_0                         1.40343
+xcy4.a3nd_n0_1                         1.38221
+xcy4.a3nd_n0_2                         1.37228
+xcy4.ad3                           8.64118e-09
+xcy4.a4an                          2.16029e-07
+xcy4.a4nd_n0_0                     1.72823e-07
+xcy4.a4nd_n0_1                     1.29618e-07
+xcy4.a4nd_n0_2                     8.64117e-08
+xcy4.a4nd_n0_3                     4.32058e-08
+xcy4.ad4                                   1.8
+xcy4.on                            8.64116e-09
+xcy4.o_u0                                  1.8
+xcy4.o_u1                                  1.8
+xcy4.o_u2                                  1.8
+xcy4.o_u3                                  1.8
+c4                                         1.8
+vc0#branch                                   0
+vp3#branch                                   0
+vg3#branch                                   0
+vp2#branch                                   0
+vg2#branch                                   0
+vp1#branch                                   0
+vg1#branch                                   0
+vp0#branch                                   0
+vg0#branch                                   0
+vdds#branch                       -2.31725e-10
+vdd#branch                        -3.22917e-10
+
+ Reference value :  1.28560e-10
+ Reference value :  6.08560e-10
+ Reference value :  1.02700e-09
+ Reference value :  1.42100e-09
+ Reference value :  1.79900e-09
+ Reference value :  2.16300e-09
+ Reference value :  2.56900e-09
+ Reference value :  3.01500e-09
+ Reference value :  3.35700e-09
+ Reference value :  3.77300e-09
+ Reference value :  4.21100e-09
+ Reference value :  4.62900e-09
+ Reference value :  5.03500e-09
+ Reference value :  5.41100e-09
+ Reference value :  5.86100e-09
+ Reference value :  6.27900e-09
+ Reference value :  6.67500e-09
+ Reference value :  7.01700e-09
+ Reference value :  7.45900e-09
+ Reference value :  7.83100e-09
+No. of Data Rows : 4050
+
+The file "q3_carry.ps" may be printed on a postscript printer.
+Note: Simulation executed from .control section 

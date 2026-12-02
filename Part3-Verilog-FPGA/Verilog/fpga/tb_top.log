@@ -1,0 +1,2 @@
+VCD info: dumpfile fpga/tb_top.vcd opened for output.
+fpga/tb_top.v:33: $finish called at 13600000 (1ps)

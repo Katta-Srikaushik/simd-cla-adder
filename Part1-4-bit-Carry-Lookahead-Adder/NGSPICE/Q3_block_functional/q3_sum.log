@@ -1,0 +1,44 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.3-sum
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+p_s                                          0
+p_m                                        1.8
+p                                   8.0419e-09
+c_s                                          0
+c_m                                        1.8
+c                                  1.48726e-08
+xdut.xx_ab                                 1.8
+s                                   3.0485e-08
+ls                                         1.8
+xf.n1                                      1.8
+xf.x                                       1.8
+xf.y                                       1.8
+xf.n2                                  1.41547
+fqb                                    0.94349
+xf.n3                              4.44711e-09
+fq                                    0.117115
+vc#branch                                    0
+vp#branch                                    0
+vdds#branch                       -4.75749e-11
+vdd#branch                        -5.22615e-05
+
+ Reference value :  1.02850e-09
+ Reference value :  3.70700e-09
+No. of Data Rows : 2532
+
+The file "q3_sum.ps" may be printed on a postscript printer.
+Note: Simulation executed from .control section 

@@ -1,0 +1,43 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.3-dff
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+ck_s                                         0
+ck_m                                       1.8
+ck                                 7.11022e-09
+d_s                                          0
+d_m                                        1.8
+d                                  5.90464e-09
+xdut.n1                                    1.8
+xdut.x                                     1.8
+xdut.y                                     1.8
+xdut.n2                                1.41547
+qb                                    0.943488
+xdut.n3                             4.4471e-09
+q                                     0.117118
+l1                                         1.8
+l2                                    0.123125
+vd#branch                                    0
+vck#branch                                   0
+vdds#branch                       -4.78805e-11
+vdd#branch                        -0.000129481
+
+ Reference value :  3.23700e-09
+ Reference value :  8.60500e-09
+No. of Data Rows : 6104
+
+The file "q3_dff.ps" may be printed on a postscript printer.
+Note: Simulation executed from .control section 

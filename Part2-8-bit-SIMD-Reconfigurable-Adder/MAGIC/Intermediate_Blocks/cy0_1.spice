@@ -1,0 +1,63 @@
+* NGSPICE file created from cy0_1.ext - technology: scmos
+
+M1000 gnd o/i1 o/y Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1001 o/y o/i1 o/a_13_49# vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1002 o/y g0 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1003 o/a_13_49# g0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+M1004 o/i1 a1nd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1005 o/i1 a1nd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.162p ps=1.62u
+M1006 c1 o/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=1.62p ps=11.7u
+M1007 c1 o/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.81p ps=8.1u
+M1008 a1nd/a_21_21# p0 gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1009 vdd p0 a1nd/y vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1010 a1nd/y c0 a1nd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1011 a1nd/y c0 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+C0 o/y c1 0.15801f
+C1 o/a_13_49# o/i1 0
+C2 a1nd/a_21_21# a1nd/y 0
+C3 o/a_13_49# vdd 0
+C4 o/i1 a1nd/y 0.16544f
+C5 vdd a1nd/y 0.39334f
+C6 o/a_13_49# o/y 0
+C7 a1nd/a_21_21# p0 0
+C8 vdd o/i1 0.27374f
+C9 a1nd/a_21_21# gnd 0
+C10 a1nd/y p0 0.0283f
+C11 gnd a1nd/y 0.06931f
+C12 vdd p0 0.03568f
+C13 g0 o/i1 0.10588f
+C14 gnd o/i1 0.18027f
+C15 c0 a1nd/y 0.16485f
+C16 o/y o/i1 0.01141f
+C17 g0 vdd 0.04123f
+C18 o/y vdd 0.15585f
+C19 vdd c0 0.08997f
+C20 gnd p0 0.01162f
+C21 g0 gnd 0.01714f
+C22 vdd c1 0.19975f
+C23 o/y g0 0.16131f
+C24 o/y gnd 0.30786f
+C25 c0 p0 0.25415f
+C26 gnd c0 0.00605f
+C27 gnd c1 0.1355f
+C28 c1 0 0.7736f
+C29 g0 0 0.44677f
+C30 c0 0 0.55266f
+C31 p0 0 0.36557f
+C32 o/y 0 1.97582f
+C33 o/i1 0 2.04919f
+C34 a1nd/y 0 2.12663f
+C35 gnd 0 1.66505f
+C36 vdd 0 9.05137f

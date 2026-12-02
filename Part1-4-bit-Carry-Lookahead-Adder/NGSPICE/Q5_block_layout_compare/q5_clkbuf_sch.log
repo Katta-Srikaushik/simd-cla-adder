@@ -1,0 +1,29 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.5-clkbuf-sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+ckin                                         0
+xd.ckm                                     1.8
+clk                                6.32334e-09
+vck#branch                                   0
+vdds#branch                                  0
+vdd#branch                        -5.01142e-11
+
+ Reference value :  4.37450e-09
+No. of Data Rows : 4538
+ck_clk              =  1.90641e-10 targ=  2.51064e-09 trig=  2.32000e-09
+ck_clk_f            =  2.07263e-10 targ=  3.52726e-09 trig=  3.32000e-09
+Note: Simulation executed from .control section 

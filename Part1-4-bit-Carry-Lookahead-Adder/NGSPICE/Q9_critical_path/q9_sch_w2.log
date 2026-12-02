@@ -1,0 +1,259 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.9-critical-path-sch-w2
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+a0_s                                       1.8
+a0_m                               7.89909e-09
+a0                                         1.8
+a1_s                                         0
+a1_m                                       1.8
+a1                                 1.06003e-08
+a2_s                                         0
+a2_m                                       1.8
+a2                                 1.06003e-08
+a3_s                                         0
+a3_m                                       1.8
+a3                                 1.06003e-08
+b0_s                                       1.8
+b0_m                               7.89909e-09
+b0                                         1.8
+b1_s                                       1.8
+b1_m                               7.89909e-09
+b1                                         1.8
+b2_s                                       1.8
+b2_m                               7.89909e-09
+b2                                         1.8
+b3_s                                       1.8
+b3_m                               7.89909e-09
+b3                                         1.8
+c0_s                                         0
+c0_m                                       1.8
+c0                                 1.48726e-08
+xdut.xpg0.gan                      3.45647e-08
+xdut.xpg0.gnd_n0_0                 1.72823e-08
+xdut.g0                                    1.8
+xdut.xpg0.xx_ab                    3.92291e-08
+xdut.p0                             6.9817e-08
+xdut.xcy1.a1an                             1.8
+xdut.xcy1.a1nd_n0_0                  0.0417675
+xdut.xcy1.ad1                      8.64117e-09
+xdut.xcy1.on                       1.04752e-08
+xdut.xcy1.o_u0                        0.443244
+xdut.c1                                    1.8
+xdut.xsm0.xx_ab                            1.8
+s0                                  3.0485e-08
+xdut.lds0                                  1.8
+xdut.xpg1.gan                              1.8
+xdut.xpg1.gnd_n0_0                 1.09988e-08
+xdut.g1                            8.64117e-09
+xdut.xpg1.xx_ab                            1.8
+xdut.p1                                    1.8
+xdut.xcy2.a1an                     3.45647e-08
+xdut.xcy2.a1nd_n0_0                1.72824e-08
+xdut.xcy2.ad1                              1.8
+xdut.xcy2.a2an                             1.8
+xdut.xcy2.a2nd_n0_0                   0.040844
+xdut.xcy2.a2nd_n0_1                   0.040844
+xdut.xcy2.ad2                      8.64117e-09
+xdut.xcy2.on                       1.04752e-08
+xdut.xcy2.o_u0                             1.8
+xdut.xcy2.o_u1                        0.443244
+xdut.c2                                    1.8
+xdut.xsm1.xx_ab                    3.69223e-08
+s1                                 6.52035e-08
+xdut.lds1                                  1.8
+xdut.xpg2.gan                              1.8
+xdut.xpg2.gnd_n0_0                 1.09988e-08
+xdut.g2                            8.64117e-09
+xdut.xpg2.xx_ab                            1.8
+xdut.p2                                    1.8
+xdut.xcy3.a1an                             1.8
+xdut.xcy3.a1nd_n0_0                    1.41557
+xdut.xcy3.ad1                      8.64117e-09
+xdut.xcy3.a2an                     7.77706e-08
+xdut.xcy3.a2nd_n0_0                5.18471e-08
+xdut.xcy3.a2nd_n0_1                2.59235e-08
+xdut.xcy3.ad2                              1.8
+xdut.xcy3.a3an                             1.8
+xdut.xcy3.a3nd_n0_0                  0.0399878
+xdut.xcy3.a3nd_n0_1                  0.0399878
+xdut.xcy3.a3nd_n0_2                  0.0399878
+xdut.xcy3.ad3                      8.64117e-09
+xdut.xcy3.on                       1.04752e-08
+xdut.xcy3.o_u0                             1.8
+xdut.xcy3.o_u1                             1.8
+xdut.xcy3.o_u2                        0.443244
+xdut.c3                                    1.8
+xdut.xsm2.xx_ab                    3.69223e-08
+s2                                 6.52035e-08
+xdut.lds2                                  1.8
+xdut.xpg3.gan                              1.8
+xdut.xpg3.gnd_n0_0                 1.09988e-08
+xdut.g3                            8.64117e-09
+xdut.xpg3.xx_ab                            1.8
+xdut.p3                                    1.8
+xdut.xcy4.a1an                             1.8
+xdut.xcy4.a1nd_n0_0                    1.41557
+xdut.xcy4.ad1                      8.64117e-09
+xdut.xcy4.a2an                             1.8
+xdut.xcy4.a2nd_n0_0                    1.40884
+xdut.xcy4.a2nd_n0_1                    1.38846
+xdut.xcy4.ad2                      8.64117e-09
+xdut.xcy4.a3an                     1.38259e-07
+xdut.xcy4.a3nd_n0_0                1.03694e-07
+xdut.xcy4.a3nd_n0_1                6.91294e-08
+xdut.xcy4.a3nd_n0_2                3.45647e-08
+xdut.xcy4.ad3                              1.8
+xdut.xcy4.a4an                             1.8
+xdut.xcy4.a4nd_n0_0                  0.0391899
+xdut.xcy4.a4nd_n0_1                  0.0391899
+xdut.xcy4.a4nd_n0_2                  0.0391899
+xdut.xcy4.a4nd_n0_3                  0.0391899
+xdut.xcy4.ad4                      8.64117e-09
+xdut.xcy4.on                       1.04752e-08
+xdut.xcy4.o_u0                             1.8
+xdut.xcy4.o_u1                             1.8
+xdut.xcy4.o_u2                             1.8
+xdut.xcy4.o_u3                        0.443244
+c4                                         1.8
+xdut.xsm3.xx_ab                    3.69223e-08
+s3                                 6.52035e-08
+xdut.lds3                                  1.8
+xdut.ldc4                          6.02798e-09
+xfs0.n1                                    1.8
+xfs0.x                                     1.8
+xfs0.y                                     1.8
+xfs0.n2                                1.41922
+qbs0                                  0.627779
+xfs0.n3                            5.46836e-09
+qs0                                    1.74077
+xfs1.n1                                    1.8
+xfs1.x                                     1.8
+xfs1.y                                     1.8
+xfs1.n2                                1.41922
+qbs1                                  0.627779
+xfs1.n3                            5.46836e-09
+qs1                                    1.74077
+xfs2.n1                                    1.8
+xfs2.x                                     1.8
+xfs2.y                                     1.8
+xfs2.n2                                1.41922
+qbs2                                  0.627779
+xfs2.n3                            5.46836e-09
+qs2                                    1.74077
+xfs3.n1                                    1.8
+xfs3.x                                     1.8
+xfs3.y                                     1.8
+xfs3.n2                                1.41922
+qbs3                                  0.627779
+xfs3.n3                            5.46836e-09
+qs3                                    1.74077
+xfc4.n1                               0.433173
+xfc4.x                             1.43338e-08
+xfc4.y                                     1.8
+xfc4.n2                              0.0381206
+qbc4                                  0.943489
+xfc4.n3                             4.4471e-09
+qc4                                   0.117117
+vc0#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdds#branch                       -3.01484e-10
+vdd#branch                         -0.00014743
+
+ Reference value :  3.28000e-12
+ Reference value :  7.22800e-11
+ Reference value :  1.42280e-10
+ Reference value :  2.15280e-10
+ Reference value :  2.90280e-10
+ Reference value :  3.61280e-10
+ Reference value :  4.31280e-10
+ Reference value :  4.97280e-10
+ Reference value :  5.65280e-10
+ Reference value :  6.33280e-10
+ Reference value :  7.01280e-10
+ Reference value :  7.68280e-10
+ Reference value :  8.34280e-10
+ Reference value :  9.10280e-10
+ Reference value :  9.77280e-10
+ Reference value :  1.03850e-09
+ Reference value :  1.11550e-09
+ Reference value :  1.19750e-09
+ Reference value :  1.27050e-09
+ Reference value :  1.34050e-09
+ Reference value :  1.41050e-09
+ Reference value :  1.48150e-09
+ Reference value :  1.55750e-09
+ Reference value :  1.63350e-09
+ Reference value :  1.70250e-09
+ Reference value :  1.77350e-09
+ Reference value :  1.84250e-09
+ Reference value :  1.91450e-09
+ Reference value :  1.99250e-09
+ Reference value :  2.06550e-09
+ Reference value :  2.13950e-09
+ Reference value :  2.20950e-09
+ Reference value :  2.29150e-09
+ Reference value :  2.38050e-09
+ Reference value :  2.46550e-09
+ Reference value :  2.55050e-09
+ Reference value :  2.63250e-09
+ Reference value :  2.71750e-09
+ Reference value :  2.80150e-09
+ Reference value :  2.89350e-09
+ Reference value :  2.98450e-09
+ Reference value :  3.07750e-09
+ Reference value :  3.16350e-09
+ Reference value :  3.24450e-09
+ Reference value :  3.38450e-09
+ Reference value :  3.58450e-09
+ Reference value :  3.79050e-09
+ Reference value :  3.99550e-09
+No. of Data Rows : 4014
+d_s0_r              =  3.91009e-10 targ=  1.49091e-09 trig=  1.09990e-09
+d_s1_r              =  4.19528e-10 targ=  1.51942e-09 trig=  1.09990e-09
+d_s2_r              =  5.88620e-10 targ=  1.68852e-09 trig=  1.09990e-09
+d_s3_r              =  6.76296e-10 targ=  1.77619e-09 trig=  1.09990e-09
+d_c4_f              =  6.13388e-10 targ=  1.71328e-09 trig=  1.09990e-09
+
+The file "q9_sch_w2.ps" may be printed on a postscript printer.
+Note: Simulation executed from .control section 
+
+Error: measure  d_s0_f  trig(TARG) : out of interval
+ meas tran d_s0_f trig v(b0) val=0.9 fall=1 targ v(s0) val=0.9 fall=last td=0.9n failed!
+
+
+Error: measure  d_s1_f  trig(TARG) : out of interval
+ meas tran d_s1_f trig v(b0) val=0.9 fall=1 targ v(s1) val=0.9 fall=last td=0.9n failed!
+
+
+Error: measure  d_s2_f  trig(TARG) : out of interval
+ meas tran d_s2_f trig v(b0) val=0.9 fall=1 targ v(s2) val=0.9 fall=last td=0.9n failed!
+
+
+Error: measure  d_s3_f  trig(TARG) : out of interval
+ meas tran d_s3_f trig v(b0) val=0.9 fall=1 targ v(s3) val=0.9 fall=last td=0.9n failed!
+
+
+Error: measure  d_c4_r  trig(TARG) : out of interval
+ meas tran d_c4_r trig v(b0) val=0.9 fall=1 targ v(c4) val=0.9 rise=last td=0.9n failed!
+

@@ -1,0 +1,35 @@
+* NGSPICE file created from cgate_simd0.ext - technology: scmos
+
+M1000 cin gnd/y vdd vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1001 cin gnd/y gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.162p ps=1.62u
+M1002 gnd/a_21_21# modeb gnd Gnd nfet w=0.36u l=0.18u
++  ad=97.2f pd=0.9u as=0.162p ps=1.62u
+M1003 vdd modeb gnd/y vdd pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.1944p ps=1.26u
+M1004 gnd/y c4 gnd/a_21_21# Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=97.2f ps=0.9u
+M1005 gnd/y c4 vdd vdd pfet w=0.72u l=0.18u
++  ad=0.1944p pd=1.26u as=0.324p ps=2.34u
+C0 gnd modeb 0.01168f
+C1 gnd gnd/a_21_21# 0
+C2 gnd gnd/y 0.07736f
+C3 vdd cin 0.19975f
+C4 vdd modeb 0.03583f
+C5 gnd/y cin 0.15801f
+C6 modeb gnd/a_21_21# 0
+C7 gnd/y modeb 0.0283f
+C8 vdd gnd/y 0.39532f
+C9 gnd c4 0.00815f
+C10 gnd/y gnd/a_21_21# 0
+C11 modeb c4 0.25415f
+C12 vdd c4 0.09272f
+C13 gnd/y c4 0.16485f
+C14 gnd cin 0.1355f
+C15 cin 0 0.7736f
+C16 c4 0 0.5495f
+C17 modeb 0 0.36557f
+C18 gnd/y 0 2.12092f
+C19 gnd 0 0.72264f
+C20 vdd 0 4.50502f

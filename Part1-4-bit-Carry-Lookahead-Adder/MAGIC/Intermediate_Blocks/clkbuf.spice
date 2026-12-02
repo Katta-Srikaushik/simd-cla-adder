@@ -1,0 +1,30 @@
+* NGSPICE file created from clkbuf.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt clkbuf gnd vdd ckin clk
+M1000 vdd a_6_69# clk vdd pfet w=2.88u l=0.18u
++  ad=0.7776p pd=3.42u as=0.7776p ps=3.42u
+M1001 vdd ckin a_6_69# vdd pfet w=1.44u l=0.18u
++  ad=0.7128p pd=3.42u as=0.648p ps=3.78u
+M1002 clk a_6_69# gnd Gnd nfet w=2.16u l=0.18u
++  ad=0.5832p pd=2.7u as=0.972p ps=5.22u
+M1003 clk a_6_69# vdd vdd pfet w=2.88u l=0.18u
++  ad=1.296p pd=6.66u as=0.7776p ps=3.42u
+M1004 a_6_69# ckin gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.5184p ps=2.7u
+M1005 gnd a_6_69# clk Gnd nfet w=2.16u l=0.18u
++  ad=0.5184p pd=2.7u as=0.5832p ps=2.7u
+M1006 clk a_6_69# vdd vdd pfet w=2.88u l=0.18u
++  ad=0.7776p pd=3.42u as=0.7128p ps=3.42u
+C0 a_6_69# ckin 0.31624f
+C1 clk vdd 1.01083f
+C2 a_6_69# clk 0.14829f
+C3 ckin clk 0.01488f
+C4 a_6_69# gnd 0.23533f
+C5 ckin gnd 0.01103f
+C6 a_6_69# vdd 0.48092f
+C7 clk gnd 0.42713f
+C8 ckin vdd 0.04697f
+.ends
+

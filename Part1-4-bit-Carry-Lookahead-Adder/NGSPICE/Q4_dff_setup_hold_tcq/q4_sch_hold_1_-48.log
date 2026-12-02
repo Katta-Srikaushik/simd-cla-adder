@@ -1,0 +1,47 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * kattasrikaushik-2025102071-q1.4-dff-sweep
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdds                                       1.8
+ck_s                                         0
+ck_m                                       1.8
+clk                                7.11022e-09
+d_s                                          0
+d_m                                        1.8
+d                                  7.89909e-09
+x1.n1                                      1.8
+x1.x                                       1.8
+x1.y                                       1.8
+x1.n2                                  1.41547
+qb                                    0.943488
+x1.n3                               4.4471e-09
+q                                     0.117118
+l1                                         1.8
+l2                                    0.123125
+vd#branch                                    0
+vck#branch                                   0
+vdds#branch                       -4.34239e-11
+vdd#branch                        -0.000129481
+
+ Reference value :  1.16050e-09
+No. of Data Rows : 3044
+tclk                =  2.09511e-09
+td                  =  2.02249e-09
+qfin                =  1.76255e-04
+Note: Simulation executed from .control section 
+
+Error: measure  tq  when(WHEN) : out of interval
+ meas tran tq when v(q)=0.9 cross=last failed!
+
